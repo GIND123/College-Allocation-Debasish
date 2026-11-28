@@ -203,7 +203,7 @@
       "label": "PGMAC counselling guide",
       "authority": "BCECEB · State quota",
       "summary": "Rounds 1 and 2 schedule, fees and deposits, freeze vs float, a seat finder by branch and category, and documents.",
-      "asOf": "2026-11-21",
+      "asOf": "2026-11-28",
       "official": "https://bceceboard.bihar.gov.in",
       "dates": [
         {
@@ -242,7 +242,7 @@
         },
         {
           "what": "Round 2 result",
-          "when": "Revised: 28 Nov · allotment orders 28 Nov – 1 Dec",
+          "when": "28 Nov · 578: 187 fresh, 127 upgraded, 264 keep their Round 1 seat · allotment orders until 1 Dec",
           "on": "2026-11-28T00:00:00+05:30"
         },
         {
@@ -522,7 +522,7 @@
       "label": "Counselling guide",
       "authority": "JCECEB · State quota",
       "summary": "The Round 2 and Round 1 schedules, who can apply, a document checklist and the fees for JCECEB state-quota seats.",
-      "asOf": "2026-11-20",
+      "asOf": "2026-11-26",
       "official": "https://jceceb.jharkhand.gov.in",
       "dates": [
         {
@@ -566,8 +566,8 @@
         },
         {
           "what": "Round 2 provisional allotment",
-          "when": "25 Nov",
-          "on": "2026-11-25T00:00:00+05:30"
+          "when": "26 Nov · 57 allotted: 44 fresh, 13 moved up",
+          "on": "2026-11-26T00:00:00+05:30"
         },
         {
           "what": "Round 2 certificate verification and admission",
@@ -993,7 +993,7 @@
       "label": "Counselling guide",
       "authority": "Baba Farid University of Health Sciences (BFUHS), Faridkot · State, management, NRI and minority quota",
       "summary": "Who can apply, quotas and minority seats, fees and security deposits, how the rounds work and what to carry, from the BFUHS prospectus.",
-      "asOf": "2026-11-19",
+      "asOf": "2026-11-27",
       "official": "https://bfuhs.ggsmch.org/",
       "dates": [
         {
@@ -1037,9 +1037,16 @@
           "to": "2026-11-17T17:00:00+05:30"
         },
         {
-          "what": "Round 2 seat matrix, choice filling and result",
-          "when": "Schedule on bfuhs.ggsmch.org · may move while MCC Round 2 is on hold",
-          "label": "Awaited"
+          "what": "Round 2 result",
+          "when": "Provisional 26 Nov · objections until 27 Nov, 3 pm · revised 27 Nov · 350 allotted (231 fresh, 111 shifted)",
+          "label": "Awaited",
+          "on": "2026-11-27T00:00:00+05:30"
+        },
+        {
+          "what": "Round 2 joining and balance fee",
+          "when": "28 Nov – 30 Nov, at the allotted college; pay the six-month fee less the security deposit online",
+          "from": "2026-11-28T00:00:00+05:30",
+          "to": "2026-11-30T23:59:00+05:30"
         }
       ]
     },
@@ -1440,7 +1447,7 @@
       "label": "WBMCC counselling guide",
       "authority": "West Bengal Medical Counselling Committee (WBMCC) · State, management and NRI quota",
       "summary": "Who can apply, how seats are shared, the ₹2 and ₹5 lakh deposits, the bond, the rounds and the documents to carry.",
-      "asOf": "2026-11-21",
+      "asOf": "2026-11-27",
       "official": "https://wbmcc.nic.in",
       "dates": [
         {
@@ -1484,9 +1491,33 @@
         },
         {
           "what": "Round 2 allotment and admission",
-          "when": "Result 26 Nov, after 4 pm · admission 27, 28 and 30 Nov, 10 am – 4 pm",
+          "when": "Result 26 Nov · 982 hold a seat: 392 fresh, 174 upgraded · admission 27, 28 and 30 Nov, 10 am – 4 pm",
           "from": "2026-11-26T16:00:00+05:30",
           "to": "2026-11-30T16:00:00+05:30"
+        },
+        {
+          "what": "Round 3 registration and fee",
+          "when": "3 Dec, 11 am – 6 Dec (registration 6 pm, fee midnight) · Round 2 seat surrender 4–5 Dec, 10 am – 4 pm",
+          "from": "2026-12-03T11:00:00+05:30",
+          "to": "2026-12-06T23:59:00+05:30"
+        },
+        {
+          "what": "Round 3 verification",
+          "when": "4, 5 and 7 Dec, 11 am – 4 pm · verified list and seat matrix 8 Dec, after 2 pm",
+          "from": "2026-12-04T11:00:00+05:30",
+          "to": "2026-12-08T14:00:00+05:30"
+        },
+        {
+          "what": "Round 3 choice filling and locking",
+          "when": "8 Dec, 5 pm – 10 Dec, 10 am",
+          "from": "2026-12-08T17:00:00+05:30",
+          "to": "2026-12-10T10:00:00+05:30"
+        },
+        {
+          "what": "Round 3 result and admission",
+          "when": "Result 14 Dec, after 4 pm · admission 15–18 Dec, 10 am – 4 pm",
+          "from": "2026-12-14T16:00:00+05:30",
+          "to": "2026-12-18T16:00:00+05:30"
         }
       ]
     }
@@ -4120,6 +4151,78 @@
       "date": "2026-11-27",
       "kind": "Notice",
       "kb": 41
+    },
+    {
+      "region": "Bihar",
+      "title": "Vacant seat position for Round 2",
+      "file": "bihar/round2-seat-matrix.pdf",
+      "date": "2026-11-24",
+      "kind": "Seat matrix",
+      "kb": 523
+    },
+    {
+      "region": "Bihar",
+      "title": "Round 2 seat allotment result",
+      "file": "bihar/round2-allotment-result.pdf",
+      "date": "2026-11-28",
+      "kind": "Allotment",
+      "kb": 289
+    },
+    {
+      "region": "Bihar",
+      "title": "Round 2 opening and closing ranks",
+      "file": "bihar/round2-opening-closing-ranks.pdf",
+      "date": "2026-11-28",
+      "kind": "Allotment",
+      "kb": 138
+    },
+    {
+      "region": "Jharkhand",
+      "title": "Round 2 state quota allotment",
+      "file": "jharkhand/round2-allotment.pdf",
+      "date": "2026-11-26",
+      "kind": "Allotment",
+      "kb": 19
+    },
+    {
+      "region": "West Bengal",
+      "title": "Round 2 provisional allotment",
+      "file": "west-bengal/round2-allotment.pdf",
+      "date": "2026-11-26",
+      "kind": "Allotment",
+      "kb": 535
+    },
+    {
+      "region": "West Bengal",
+      "title": "Tentative schedule for Round 3 (27 Nov)",
+      "file": "west-bengal/round3-schedule.pdf",
+      "date": "2026-11-27",
+      "kind": "Schedule",
+      "kb": 242
+    },
+    {
+      "region": "Punjab",
+      "title": "Tentative vacancy position for Round 2",
+      "file": "punjab/round2-tentative-vacancies.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 80
+    },
+    {
+      "region": "Punjab",
+      "title": "Remaining schedule for Round 2: result 26 Nov, revised 27 Nov, joining 28–30 Nov",
+      "file": "punjab/round2-remaining-schedule.pdf",
+      "date": "2026-11-23",
+      "kind": "Schedule",
+      "kb": 40
+    },
+    {
+      "region": "Punjab",
+      "title": "Round 2 revised provisional allotment",
+      "file": "punjab/round2-revised-allotment.pdf",
+      "date": "2026-11-27",
+      "kind": "Allotment",
+      "kb": 161
     }
   ],
   "updates": [
@@ -5166,6 +5269,36 @@
       "region": "Odisha",
       "text": "Round 2: revised merit list after new registration, 272 seats vacant after Round 1 and 159 newly added seats.",
       "link": "/roadmap/odisha/round-2/choice-filling"
+    },
+    {
+      "date": "2026-11-28",
+      "region": "Bihar",
+      "text": "Round 2 result: 578 candidates hold a seat, 187 fresh allotments and 127 upgrades; 264 keep their Round 1 seat. Allotment orders until 1 Dec, admission 30 Nov – 1 Dec.",
+      "link": "/analysis?r=bihar&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-27",
+      "region": "Punjab",
+      "text": "Round 2 revised provisional allotment: 350 candidates, 231 fresh and 111 shifted to a new seat. Join and pay the balance fee 28–30 Nov.",
+      "link": "/analysis?r=punjab&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-27",
+      "region": "West Bengal",
+      "text": "Round 3 tentative schedule: register 3–6 Dec, choices 8–10 Dec, result 14 Dec, admission 15–18 Dec.",
+      "doc": "west-bengal/round3-schedule.pdf"
+    },
+    {
+      "date": "2026-11-26",
+      "region": "West Bengal",
+      "text": "Round 2 result: 982 candidates hold a seat after Round 2, 392 fresh allotments and 174 upgrades. Admission 27, 28 and 30 Nov.",
+      "link": "/analysis?r=west-bengal&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-26",
+      "region": "Jharkhand",
+      "text": "Round 2 state quota allotment: 57 seats, 44 fresh and 13 moved up from a Round 1 seat. Verification and admission until 30 Nov.",
+      "link": "/analysis?r=jharkhand&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -5197,8 +5330,8 @@
     },
     "Bihar": {
       "stage": "Round 2",
-      "note": "Round 1 allotted 765 seats. Round 2: free exit 22–23 Nov, choices 24–25 Nov, result 28 Nov.",
-      "asOf": "2026-11-23"
+      "note": "Round 2 result out 28 Nov (578); admission 30 Nov – 1 Dec.",
+      "asOf": "2026-11-28"
     },
     "Chandigarh": {
       "stage": "Round 2",
@@ -5232,8 +5365,8 @@
     },
     "Jharkhand": {
       "stage": "Round 2",
-      "note": "Round 2 final merit list out 20 Nov; choices 21–24 Nov, allotment 25 Nov.",
-      "asOf": "2026-11-23"
+      "note": "Round 2 allotment out 26 Nov (57); admission until 30 Nov.",
+      "asOf": "2026-11-28"
     },
     "Kerala": {
       "stage": "Round 1",
@@ -5287,8 +5420,8 @@
     },
     "West Bengal": {
       "stage": "Round 2",
-      "note": "Round 2 eligible list and seat matrix out 21 Nov; result 26 Nov.",
-      "asOf": "2026-11-23"
+      "note": "Round 2 result out 26 Nov (982); Round 3 registration from 3 Dec.",
+      "asOf": "2026-11-28"
     },
     "Tripura": {
       "stage": "Round 1",
@@ -5317,8 +5450,8 @@
     },
     "Punjab": {
       "stage": "Round 2",
-      "note": "Round 2 registration closed 16 Nov; seat matrix and choice filling dates awaited.",
-      "asOf": "2026-11-19"
+      "note": "Round 2 revised allotment out 27 Nov (350); join by 30 Nov.",
+      "asOf": "2026-11-28"
     },
     "Haryana": {
       "stage": "Round 1",
@@ -5970,6 +6103,66 @@
       "date": "2026-11-27",
       "doc": "odisha/round2-allotment.pdf",
       "file": "odisha/allotment-round2.json"
+    },
+    {
+      "id": "seat-matrix-round-2",
+      "region": "Bihar",
+      "kind": "seats",
+      "round": "Round 2",
+      "title": "Vacant seat position for Round 2",
+      "date": "2026-11-24",
+      "doc": "bihar/round2-seat-matrix.pdf",
+      "file": "bihar/seat-matrix-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Bihar",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 seat allotment result",
+      "date": "2026-11-28",
+      "doc": "bihar/round2-allotment-result.pdf",
+      "file": "bihar/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Jharkhand",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 state quota allotment",
+      "date": "2026-11-26",
+      "doc": "jharkhand/round2-allotment.pdf",
+      "file": "jharkhand/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "West Bengal",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 provisional allotment",
+      "date": "2026-11-26",
+      "doc": "west-bengal/round2-allotment.pdf",
+      "file": "west-bengal/allotment-round2.json"
+    },
+    {
+      "id": "seat-matrix-round-2",
+      "region": "Punjab",
+      "kind": "seats",
+      "round": "Round 2",
+      "title": "Tentative vacancy position for Round 2",
+      "date": "2026-11-13",
+      "doc": "punjab/round2-tentative-vacancies.pdf",
+      "file": "punjab/seat-matrix-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Punjab",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 revised provisional allotment",
+      "date": "2026-11-27",
+      "doc": "punjab/round2-revised-allotment.pdf",
+      "file": "punjab/allotment-round2.json"
     }
   ],
   "bonds": {

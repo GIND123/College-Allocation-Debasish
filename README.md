@@ -257,6 +257,13 @@ From the client's 25 and 27 Nov folders:
 - The Round 2 seats (431): 272 vacant after Round 1 (virtual vacancies, printed 0, are left out), and the 159 newly added seats, typed in from a scanned matrix and checked against all its row and column totals.
 - The final Round 1 admissions (24 Nov; 209), and the Round 2 allotment (27 Nov; 361: 264 fresh, 97 upgraded). It is linked to the Round 2 list by CMR (DNB seats use the in-service CMR); 350 also match by application number and the 11 new registrants by name.
 
+From the client's 29 Nov folder, Round 2 allotments checked against each state's Round 1 allotment:
+
+- **Bihar** (28 Nov; 578): 187 fresh, 127 upgraded, 264 keep their Round 1 seat. Every kept seat is the Round 1 seat, and every upgrade has one to leave. The Round 2 vacant seats are 647, matching the printed total.
+- **Jharkhand** (26 Nov; 57): 44 fresh, 13 moved up. Every CML rank matches the Round 2 merit list.
+- **West Bengal** (26 Nov; 982): 392 fresh, 174 upgraded, 416 keeping their Round 1 seat, every one equal to it. Courses are matched to the Round 2 matrix's codes; four held only from Round 1 use Round 1's.
+- **Punjab** (27 Nov, revised; 350): Round 2 took fresh registrations, so its merit numbers are new. Candidates are linked to the Round 1 list by registration id, and their roll numbers all match. "Allotted" is the Round 2 seat and "Shifted" the seat left behind; that seat is the Round 1 seat for 105 of the 111 movers. The PDF breaks words anywhere, so courses are matched by their letters against the vacancy list's names.
+
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
 
 ## Seat matrix of India (`/seats`)
