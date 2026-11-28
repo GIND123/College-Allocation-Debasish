@@ -911,6 +911,11 @@
           "on": "2026-11-08T11:03:00+05:30"
         },
         {
+          "what": "Final Round 1 admissions",
+          "when": "24 Nov · 209 admitted after the upgrade and resignations",
+          "label": "Published"
+        },
+        {
           "what": "Round 2 registration and counselling fee",
           "when": "9 Nov – 10 Nov, 11:55 pm (SB Collect)",
           "from": "2026-11-09T00:00:00+05:30",
@@ -934,8 +939,8 @@
         },
         {
           "what": "Round 2 revised merit list and seat matrix",
-          "when": "21 Nov, 4 pm",
-          "on": "2026-11-21T16:00:00+05:30"
+          "when": "Revised merit list after new registration and the newly added seats: 23 Nov",
+          "on": "2026-11-23T00:00:00+05:30"
         },
         {
           "what": "Round 2 choice locking",
@@ -945,14 +950,14 @@
         },
         {
           "what": "Round 2 allotment-cum-admission letter",
-          "when": "26 Nov, from 10 am",
-          "on": "2026-11-26T10:00:00+05:30"
+          "when": "27 Nov · 361 allotted: 264 fresh, 97 upgraded",
+          "on": "2026-11-27T00:00:00+05:30"
         },
         {
           "what": "Round 2 reporting at MKCG Berhampur",
-          "when": "27–28 Nov, 10 am – 5 pm, with original CLC and the fee receipt",
-          "from": "2026-11-27T10:00:00+05:30",
-          "to": "2026-11-28T17:00:00+05:30"
+          "when": "29–30 Nov, 10 am – 5 pm (report 10 am – 1 pm), LT 650, with original CLC, bond and the SB Collect receipt",
+          "from": "2026-11-29T10:00:00+05:30",
+          "to": "2026-11-30T17:00:00+05:30"
         }
       ]
     },
@@ -4059,6 +4064,62 @@
       "date": "2026-11-21",
       "kind": "Seat matrix",
       "kb": 218
+    },
+    {
+      "region": "Odisha",
+      "title": "Round 2 revised provisional merit list, after new registration (No. 105)",
+      "file": "odisha/round2-revised-merit-list.pdf",
+      "date": "2026-11-23",
+      "kind": "Merit list",
+      "kb": 1847
+    },
+    {
+      "region": "Odisha",
+      "title": "Seats vacant after Round 1 and its resignation round (0 = virtual vacancy)",
+      "file": "odisha/round2-vacancy-after-round1.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 347
+    },
+    {
+      "region": "Odisha",
+      "title": "Round 2 provisional seat matrix: newly added seats only (No. 104)",
+      "file": "odisha/round2-newly-added-seats.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 642
+    },
+    {
+      "region": "Odisha",
+      "title": "Candidates finally admitted after Round 1, its upgraded round and resignation (209)",
+      "file": "odisha/round1-final-admissions.pdf",
+      "date": "2026-11-24",
+      "kind": "Allotment",
+      "kb": 327
+    },
+    {
+      "region": "Odisha",
+      "title": "Round 2 common allotment (real-time, against clear and virtual vacancies)",
+      "file": "odisha/round2-allotment.pdf",
+      "date": "2026-11-27",
+      "kind": "Allotment",
+      "kb": 420
+    },
+    {
+      "region": "Odisha",
+      "title": "Round 2 reporting (No. 113): 29–30 Nov at MKCG Berhampur, documents and admission fees",
+      "file": "odisha/round2-reporting-notice.pdf",
+      "date": "2026-11-27",
+      "kind": "Notice",
+      "kb": 1780
+    },
+    {
+      "region": "Odisha",
+      "title": "SBI Collect: for the new colleges, pay under MKCG Medical College and write the allotted college on the receipt",
+      "file": "odisha/sbi-collect-new-colleges.pdf",
+      "date": "2026-11-27",
+      "kind": "Notice",
+      "kb": 41
     }
   ],
   "updates": [
@@ -5093,6 +5154,18 @@
       "region": "Karnataka",
       "text": "KEA lists the Round 1 Choice-2 seats that will be offered in Round 2 if their holders get a higher option, and published a revised fee structure (21 Nov).",
       "doc": "karnataka/round1-choice-2-seats.pdf"
+    },
+    {
+      "date": "2026-11-27",
+      "region": "Odisha",
+      "text": "Round 2 allotment: 361 candidates, 264 fresh and 97 upgraded, including seats in the new colleges at Talcher, Phulbani, Sundargarh and Keonjhar. Report at MKCG Berhampur on 29–30 Nov.",
+      "link": "/analysis?r=odisha&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-23",
+      "region": "Odisha",
+      "text": "Round 2: revised merit list after new registration, 272 seats vacant after Round 1 and 159 newly added seats.",
+      "link": "/roadmap/odisha/round-2/choice-filling"
     }
   ],
   "highlight": {
@@ -5109,8 +5182,8 @@
     },
     "Odisha": {
       "stage": "Round 2",
-      "note": "Round 2 flow chart out 16 Nov; seat matrix and merit list due 18 Nov.",
-      "asOf": "2026-11-17"
+      "note": "Round 2 allotment out 27 Nov (361); report at MKCG Berhampur on 29–30 Nov.",
+      "asOf": "2026-11-27"
     },
     "Andhra Pradesh": {
       "stage": "Round 1",
@@ -5856,6 +5929,47 @@
       "date": "2026-11-21",
       "doc": "west-bengal/round2-seat-matrix.pdf",
       "file": "west-bengal/seat-matrix-round2.json"
+    },
+    {
+      "id": "merit-list-round-2",
+      "region": "Odisha",
+      "kind": "merit",
+      "round": "Round 2",
+      "title": "Round 2 revised merit list, after new registration: direct, in-service, DNB and diploma",
+      "date": "2026-11-23",
+      "doc": "odisha/round2-revised-merit-list.pdf",
+      "file": "odisha/merit-list-round2.json"
+    },
+    {
+      "id": "seat-matrix-round-2",
+      "region": "Odisha",
+      "kind": "seats",
+      "round": "Round 2",
+      "title": "Round 2 seats: vacancies after Round 1 and the newly added seats",
+      "date": "2026-11-23",
+      "doc": "odisha/round2-vacancy-after-round1.pdf",
+      "file": "odisha/seat-matrix-round2.json"
+    },
+    {
+      "id": "allotment-round-1-final",
+      "region": "Odisha",
+      "kind": "allotment",
+      "round": "Round 1",
+      "title": "Final Round 1 admissions, after the upgrade and resignations",
+      "short": "Final Round 1 admissions",
+      "date": "2026-11-24",
+      "doc": "odisha/round1-final-admissions.pdf",
+      "file": "odisha/allotment-round1-final.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Odisha",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 common allotment",
+      "date": "2026-11-27",
+      "doc": "odisha/round2-allotment.pdf",
+      "file": "odisha/allotment-round2.json"
     }
   ],
   "bonds": {

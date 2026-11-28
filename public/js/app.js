@@ -1803,8 +1803,8 @@ async function viewRoadmap() {
     e.preventDefault();
     history.pushState({}, '', a.pathname);
     rpPanel(info);
-    const p = $('#rp-panel');
-    if (p.getBoundingClientRect().top < 0) p.scrollIntoView({ block: 'start' });
+    const p = $('#rp-panel'); // gone when the step left the roadmap (a round's Allotment opens Allotment analysis)
+    if (p && p.getBoundingClientRect().top < 0) p.scrollIntoView({ block: 'start' });
   });
   const more = $('#rp-alldates');
   if (more) more.onclick = () => { $$('.rp-dates li[hidden]').forEach(li => { li.hidden = false; }); more.remove(); };
@@ -2508,10 +2508,10 @@ function bondMap(B, lakh, pick) {
   draw();
 }
 
-// ---- rank track: each All India Rank's seats in All India and state counselling, and the state merit lists it is on ----------
+// ---- rank trail: each All India Rank's seats in All India and state counselling, and the state merit lists it is on ----------
 async function viewJourney() {
   view.innerHTML = `<div class="sm jr">
-    <div class="page-head"><div><div class="eyebrow">Counselling 2026 · Rounds 1 and 2</div><h1>Rank track</h1>
+    <div class="page-head"><div><div class="eyebrow">Counselling 2026 · Rounds 1 and 2</div><h1>Rank trail</h1>
       <p>How each NEET-PG rank fared in All India and state counselling: the All India (MCC) seat and every state seat it was given, side by side,
         and the state merit lists it is on. Every rank can take part in All India counselling; the state merit lists show which states' counselling it is eligible for too.
         A rank holding two seats will give one up, and that seat comes back in the next round.</p></div></div>
@@ -2520,7 +2520,7 @@ async function viewJourney() {
   try { D = await api('/api/journey'); }
   catch (e) {
     if (e.status === 401) { S.user = null; renderTop(); return route(); }
-    $('#jr-body').innerHTML = `<div class="empty"><h3>Couldn't load the rank track</h3><p>${esc(e.message)}</p></div>`; return;
+    $('#jr-body').innerHTML = `<div class="empty"><h3>Couldn't load the rank trail</h3><p>${esc(e.message)}</p></div>`; return;
   }
   if (S.path !== '/journey') return;
   const t = i => D.strings[i];
@@ -2582,7 +2582,7 @@ async function viewJourney() {
       { t: 'Eligible for <span class="sub">from the state merit lists</span>', cls: 'wrapcell', r: eligCell },
       { t: 'Outcome', r: r => `<span class="rp-chip">${esc(r.outcome)}</span>` }],
     summary: v => v.length ? `<b>${fmt(v.length)}</b> rank${v.length === 1 ? '' : 's'}` : 'No ranks match.',
-    csv: { name: 'rankround-rank-track.csv', head: ['NEET-PG rank', 'Outcome', 'All India seat', 'State seats', 'On the merit lists of'],
+    csv: { name: 'rankround-rank-trail.csv', head: ['NEET-PG rank', 'Outcome', 'All India seat', 'State seats', 'On the merit lists of'],
       row: r => [r.air, r.outcome, r.ai.map(x => `${aiMany ? sets[x[0]].label + ": " : ""}${t(x[1])} | ${t(x[2])} | ${t(x[3])} | ${t(x[4])}`).join(' ; '),
         r.st.map(x => `${sets[x[0]].region} (${sets[x[0]].label}): ${t(x[1])} | ${t(x[2])} | ${t(x[3])} | ${t(x[4])}${t(x[7]) ? ' | ' + t(x[7]) : ''}`).join(' ; '), r.elig.join(', ')] }
   });
@@ -2726,7 +2726,7 @@ async function viewAnalysis() {
 }
 
 function viewGate(p) {
-  const what = { '/predict': 'the predictor', '/cutoffs': 'the cut-off tables', '/shortlist': 'your shortlist', '/seats': 'the seat matrix of India', '/journey': 'the rank track', '/analysis': 'the allotment analysis' }[p];
+  const what = { '/predict': 'the predictor', '/cutoffs': 'the cut-off tables', '/shortlist': 'your shortlist', '/seats': 'the seat matrix of India', '/journey': 'the rank trail', '/analysis': 'the allotment analysis' }[p];
   S.intended = p;
   view.innerHTML = `<div class="gate">
     <div class="eyebrow" style="display:inline-flex;gap:8px;align-items:center">${icon.lock.replace('<svg', '<svg style="width:13px;height:13px"')} Members' tool</div>

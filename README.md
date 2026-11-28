@@ -251,6 +251,12 @@ From the client's 23 Nov folder (each checked against the printed totals):
 - **West Bengal** Round 2: the seat matrix (1,026) and the list of 2,282 candidates eligible for choice filling. That PDF's text layer is scrambled, so it is read by OCR (`ocr_grid.py`); ranks rise without a break and the serial numbers match, and names are left out.
 - **Tamil Nadu**: the Round 2 virtual vacancy (731 seats that may fall vacant).
 
+From the client's 25 and 27 Nov folders:
+
+- **Odisha** Round 2: the revised merit list after new registration (23 Nov; 1,279 direct, 324 in-service, 126 DNB, 190 diploma). The PDF is page images, so it is read by OCR (`ocr_grid.py`). CMR runs 1..N in every list; candidates also on the Round 1 list are matched by NEET roll, and their AIR, score, application number and name come from that text PDF (OCR misread 10 AIRs and 29 scores, which those replace). The 76 new registrants keep their OCR'd AIR, checked to rise with their rank, and get no name.
+- The Round 2 seats (431): 272 vacant after Round 1 (virtual vacancies, printed 0, are left out), and the 159 newly added seats, typed in from a scanned matrix and checked against all its row and column totals.
+- The final Round 1 admissions (24 Nov; 209), and the Round 2 allotment (27 Nov; 361: 264 fresh, 97 upgraded). It is linked to the Round 2 list by CMR (DNB seats use the in-service CMR); 350 also match by application number and the 11 new registrants by name.
+
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
 
 ## Seat matrix of India (`/seats`)
@@ -299,7 +305,7 @@ All India files can carry the same optional **Quota** column (MCC's All India, S
 
 **MCC 2026 Round 1** is built in: `server/seed/mcc-aiq-2026-r1.json` holds MCC's Round 1 result (MD/MS, DNB and NBEMS diploma; 28,584 allotments) rolled up by college, course, category and quota, as one national All India dataset with each seat's college state (a filter on the predictor). Institute names are shortened from MCC's "name, address" text; the college type comes from the quota, and for DNB hospitals is inferred from the name. **Round 2** (result of 20 Nov) is `server/seed/mcc-aiq-2026-r2.json` in the same form: the 29,292 Round 2 allotments (fresh allotments, upgrades and retained Round 1 seats), as its own dataset. The roadmap file `server/region-data/all-india/allotment-round2.json` holds the 31,082 seats held after Round 2 in the client's three categories: Fresh allotment (11,057), Freeze (1,790 Round 1 seats kept by candidates who reported and did not opt for an upgrade) and Float (18,235 who opted for one: 9,650 upgraded, 8,585 kept their seat). Round 3 goes in the same way.
 
-**Rank track** (`/journey`, formerly the rank journey) joins every allotment list on the NEET-PG All India Rank, and adds the state merit lists each rank is on: a rank on a state's merit list is eligible for its counselling, as every rank is for All India. Lists without an AIR (Tamil Nadu's) and lists of rejected candidates are left out; only ranks and state names are sent, never names.
+**Rank trail** (`/journey`, formerly the rank journey and the rank track) joins every allotment list on the NEET-PG All India Rank, and adds the state merit lists each rank is on: a rank on a state's merit list is eligible for its counselling, as every rank is for All India. Lists without an AIR (Tamil Nadu's) and lists of rejected candidates are left out; only ranks and state names are sent, never names.
 
 **Allotment analysis** (`/analysis`) reads the roadmap allotment files (MCC and every state) and rolls each list up by college and course, course, or college, with the first and last rank allotted in each row and for the whole selection; for a state list that also prints NEET AIR it can rank by either. It is the one place for allotment lists: the roadmap's Allotment step opens it on that list, and "Each seat" shows the full list with rank search. First ranks are shown in green, last ranks in red, and there is an Institution filter.
 

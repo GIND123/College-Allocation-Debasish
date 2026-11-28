@@ -274,7 +274,7 @@ test('roadmap pages: guides and stages for everyone, data by account and state',
   assert.deepEqual(od.stages, ['Registration', 'Merit List', 'Round 1', 'Round 2', 'Round 3', 'Stray Vacancy']);
   assert.equal(od.progress.stage, 'Round 2');
   assert.equal(od.access, 'signin');
-  assert.deepEqual(od.data.map(d => d.id).sort(), ['allotment-round-1', 'allotment-round-1-upgraded', 'merit-list-2026', 'seat-matrix-round-1']);
+  assert.deepEqual(od.data.map(d => d.id).sort(), ['allotment-round-1', 'allotment-round-1-final', 'allotment-round-1-upgraded', 'allotment-round-2', 'merit-list-2026', 'merit-list-round-2', 'seat-matrix-round-1', 'seat-matrix-round-2']);
   const guide = od.guides.find(g => g.slug === 'odisha');
   assert.ok(guide.sections.some(s => s.id === 'key-dates'), 'guide sections are listed');
   const sec = (await v('/api/sections/odisha/key-dates')).json;
@@ -509,7 +509,20 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.equal(sum(r2.filter(r => r.source === 'Newly added')), 3468);
   // rank journey: AIR 42 took a seat in Odisha's Round 1
   const j = (await b('/api/journey')).json;
-  assert.equal(j.sets.length, 20, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov)');
+  assert.equal(j.sets.length, 22, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov)');
+  // 28 Nov: Odisha Round 2, as printed (the merit list is read by OCR and checked against the Round 1 list)
+  const om = (await b('/api/regions/odisha/data/merit-list-round-2')).json.lists;
+  assert.deepEqual(om.map(l => l.rows.length), [1279, 324, 126, 190]);
+  assert.ok(om.every(l => l.rows.every((r, i) => r.ranks.UR === i + 1 && (i === 0 || r.total <= l.rows[i - 1].total))), 'CMR in order, scores never rise');
+  assert.ok(om.flatMap(l => l.rows).every(r => r.name ? r.app : !r.app), 'names only from the Round 1 list');
+  const oa = (await b('/api/regions/odisha/data/allotment-round-2')).json.rows, omv = {};
+  for (const r of oa) omv[r.move] = (omv[r.move] || 0) + 1;
+  assert.deepEqual(omv, { 'Fresh allotment': 264, Upgraded: 97 });
+  assert.ok(oa.every(r => r.air && r.cand), 'every Round 2 allottee is on the Round 2 merit list');
+  const os2 = (await b('/api/regions/odisha/data/seat-matrix-round-2')).json.rows;
+  assert.equal(sum(os2.filter(r => r.source === 'Newly added')), 159);
+  assert.equal(sum(os2), 431);
+  assert.equal((await b('/api/regions/odisha/data/allotment-round-1-final')).json.rows.length, 209);
   assert.ok(['West Bengal', 'Jharkhand'].every(r => j.regions.includes(r)), 'Round 2 lists of West Bengal and Jharkhand show eligibility');
   // 23 Nov: each new list as printed
   const bs = (await b('/api/regions/bihar/data/seat-matrix-round-1')).json.rows, ba = (await b('/api/regions/bihar/data/allotment-round-1')).json.rows;

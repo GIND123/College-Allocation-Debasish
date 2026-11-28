@@ -1,4 +1,4 @@
-// Rank track: for every NEET-PG All India Rank, the seat it was given in All India counselling (MCC) and in each state's
+// Rank trail: for every NEET-PG All India Rank, the seat it was given in All India counselling (MCC) and in each state's
 // counselling, from the allotment lists on the roadmap pages, and the state merit lists it is on (where it can take part).
 // Only ranks and state names leave the server: never a candidate's name or roll number. A state seat is matched only where the state's list gives the
 // candidate's NEET-PG rank (some lists print only the state merit position, and those can't be joined).
