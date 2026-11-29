@@ -2598,7 +2598,15 @@ function anRows(D) {
     course: D.course[r[4]], programme: progOf(D.course[r[4]]), category: D.cat[r[5]], type: D.type?.[r[7]] || '', status: D.status?.[r[8]] || '' }));
   const isAir = /NEET AIR/i.test(D.rankLabel || '');
   return D.rows.map(r => ({ rank: r.rank, rl: r.rl, air: isAir ? r.rank : r.air, college: r.college, state: '', quota: r.quota || '', course: r.course,
-    programme: r.programme || progOf(r.course), category: r.category || '', type: r.type || '', status: r.move || '' }));
+    programme: r.programme || progOf(r.course), category: r.category || '', type: r.type || '', status: r.move || '', stream: streamOf(r) }));
+}
+// Direct or in-service. Several states rank in-service candidates on a list of their own (Odisha's in-service CMR starts again at 1),
+// so the two are never rolled up together. UP ranks MD/MS and DNB candidates on two merit lists, each starting at 1.
+const AN_STREAMS = ['Direct', 'In-service', 'MD/MS merit list', 'DNB merit list'];
+function streamOf(r) {
+  if (r.list === 'MD/MS' || r.list === 'DNB') return `${r.list} merit list`;
+  const t = [r.note, r.quota, r.category].filter(Boolean).join(' | ');
+  return !/non[- ]?service/i.test(t) && /in[- ]?service|^service\b|\(service\)|\| service\b|PMHS|\(GDO\)/i.test(t) ? 'In-service' : 'Direct';
 }
 async function viewAnalysis() {
   view.innerHTML = `<div class="sm an">
@@ -2619,9 +2627,9 @@ async function viewAnalysis() {
     .sort((a, b) => (b === ALL_INDIA) - (a === ALL_INDIA) || a.localeCompare(b));
   if (!regions.length) { $('#an-body').innerHTML = '<div class="empty"><h3>No allotment lists yet</h3></div>'; return; }
   const want = regions.find(r => slugOf(r) === qs.get('r')) || (regions.includes(S.user?.state) ? S.user.state : ALL_INDIA);
-  let region = regions.includes(want) ? want : regions[0], listId = qs.get('l') || '', group = AN_GROUPS[qs.get('g')] ? qs.get('g') : 'cc', basis = qs.get('b') === 'air' ? 'air' : 'rank';
+  let region = regions.includes(want) ? want : regions[0], listId = qs.get('l') || '', group = AN_GROUPS[qs.get('g')] ? qs.get('g') : 'cc', basis = qs.get('b') === 'air' ? 'air' : 'rank', stream = AN_STREAMS.find(x => slugOf(x) === qs.get('s')) || AN_STREAMS[0];
   $('#an-region').innerHTML = regions.map(r => `<option value="${esc(r)}"${r === region ? ' selected' : ''}>${esc(r === ALL_INDIA ? 'All India (MCC)' : r)}${r === S.user?.state ? ' · your state' : ''}</option>`).join('');
-  const keep = () => history.replaceState({}, '', `/analysis?r=${slugOf(region)}&l=${encodeURIComponent(listId)}&g=${group}${basis === 'air' ? '&b=air' : ''}`);
+  const keep = () => history.replaceState({}, '', `/analysis?r=${slugOf(region)}&l=${encodeURIComponent(listId)}&g=${group}${basis === 'air' ? '&b=air' : ''}${stream !== AN_STREAMS[0] ? '&s=' + slugOf(stream) : ''}`);
   const fail = (e, what) => { $('#an-body').innerHTML = `<div class="empty"><h3>Couldn't load ${what}</h3><p>${esc(e.message)}</p></div>`; };
   let info, D, rows;
   const loadRegion = async () => {
@@ -2650,6 +2658,7 @@ async function viewAnalysis() {
   };
   // Regrouping or switching the rank keeps the filters already chosen; another list starts afresh.
   const draw = (same = false) => {
+    if (same) stream = $('#an-body [data-s="stream"][aria-pressed="true"]')?.dataset.v || stream;
     const was = same ? { prog: $('#an-body [data-p][aria-pressed="true"]')?.dataset.p ?? '', q: $('#x-q')?.value || '',
       x: Object.fromEntries($$('#an-body [data-x]').map(el => [el.dataset.x, el.value])) } : { prog: '', q: '', x: {} };
     keep();
@@ -2669,7 +2678,7 @@ async function viewAnalysis() {
     const roll = v => {
       const m = new Map();
       for (const r of v) {
-        const key = [...by(r), r.quota, r.category].join('\u0001');
+        const key = [...by(r), r.stream, r.quota, r.category].join('\u0001');
         let g = m.get(key);
         if (!g) m.set(key, g = { college: r.college, state: r.state, type: r.type, course: r.course, programme: r.programme, quota: r.quota, category: r.category, seats: 0, first: null, last: null });
         g.seats++;
@@ -2687,8 +2696,12 @@ async function viewAnalysis() {
       rows,
       intro: `<div class="rp-stats">${[[rows.length, 'seats allotted'],
           ...PROGS.map(p => [rows.filter(r => r.programme === p).length, p]).filter(([n]) => n)].map(([n, t]) => `<div><b>${fmt(n)}</b><span>${esc(t)}</span></div>`).join('')}</div>
-        ${D.note ? `<p class="an-note muted">${esc(D.note)}</p>` : ''}`,
+        ${D.note ? `<p class="an-note muted">${esc(D.note)}</p>` : ''}
+        ${!many('stream') ? '' : rows.some(r => r.stream === 'Direct') ? `<p class="an-note muted">Direct and in-service candidates are shown apart: in-service ranks carry service weightage (in some states they are a list of their own), so the two can't be compared.${other ? ' Among in-service candidates the NEET AIR need not rise with the rank.' : ''}</p>`
+          : `<p class="an-note muted">The MD/MS and DNB merit lists are numbered separately, so their ranks are shown apart.</p>`}`,
       prog: { of: r => r.programme, all: true, value: was.prog },
+      segs: many('stream') ? [(v => ({ id: 'stream', label: v.includes('Direct') ? 'Candidates' : 'Merit list', values: v, of: r => r.stream, value: v.includes(stream) ? stream : v[0] }))(
+        AN_STREAMS.filter(x => rows.some(r => r.stream === x)))] : [],
       selects: [
         ...(many('state') ? [{ id: 'state', label: 'State', all: 'All states', of: r => r.state }] : []),
         ...(many('type') ? [{ id: 'type', label: 'College type', all: 'All (Govt + Private)', of: r => r.type }] : []),
