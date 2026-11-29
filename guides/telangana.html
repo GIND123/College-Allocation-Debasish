@@ -97,6 +97,7 @@ footer{color:var(--muted);font-size:13px;margin-top:24px;text-align:center}
 
 <nav aria-label="Sections">
   <a href="#dates">Dates</a>
+  <a href="#where-telangana-stands">Where it stands</a>
   <a href="#eligible">Eligibility</a>
   <a href="#cutoff">Cutoffs</a>
   <a href="#seats">Reservations</a>
@@ -108,9 +109,9 @@ footer{color:var(--muted);font-size:13px;margin-top:24px;text-align:center}
 </nav>
 
 <div class="countdown" id="cd">
-  <div class="lbl">Application closes</div>
-  <div class="big" id="cdText">4:00 PM, 23 Oct 2026</div>
-  <div class="small">Online at tspgmed.tsche.in · Opened 4:00 PM, 15 Oct 2026</div>
+  <div class="lbl">Government quota Phase 2: report at the allotted college by</div>
+  <div class="big" id="cdText">2:00 PM, 30 Nov 2026</div>
+  <div class="small">Management quota Phase 2: report by 2:00 PM, 4 Dec 2026</div>
 </div>
 
 <section id="dates">
@@ -120,9 +121,27 @@ footer{color:var(--muted);font-size:13px;margin-top:24px;text-align:center}
     <li><span class="d">15 Oct, 4 PM</span><span>Online application and certificate upload opens</span></li>
     <li><span class="d">23 Oct, 4 PM</span><span><b>Last moment to apply</b></span></li>
     <li><span class="d">30 Sep 2026</span><span>Cutoff date for internship completion and for counting in-service years</span></li>
-    <li><span class="d">To be notified</span><span>Provisional &amp; final merit list, web options, start of classes</span></li>
+    <li><span class="d">7 Nov</span><span>Provisional merit list of registered candidates (government quota)</span></li>
+    <li><span class="d">13 Nov</span><span>Final merit list, seat matrices and fee structure; Phase 1 web options 13–15 Nov, 2 PM</span></li>
+    <li><span class="d">16 Nov</span><span>Phase 1 allotment (revised the same day): 1,350 seats; report by 19 Nov, 4 PM</span></li>
+    <li><span class="d">18 Nov</span><span>Management quota final merit list and seat matrix; web options 19 Nov, 6 AM – 20 Nov, 2 PM</span></li>
+    <li><span class="d">20 Nov</span><span>Management quota Phase 1 allotment: 461 seats; report by 26 Nov, 4 PM. Classes began 20 Nov</span></li>
+    <li><span class="d">23 Nov</span><span>Government quota Phase 2 vacancies (761); web options 24 Nov, 6 AM – 25 Nov, 12 noon</span></li>
+    <li><span class="d">25 Nov</span><span><b>Government quota Phase 2 allotment</b>: report by <b>30 Nov, 2 PM</b></span></li>
+    <li><span class="d">27 Nov</span><span>Management quota Phase 2 vacancies (742); web options 27 Nov, 6 AM – 28 Nov, 11 AM</span></li>
+    <li><span class="d">28 Nov</span><span><b>Management quota Phase 2 revised allotment</b>: report by <b>4 Dec, 2 PM</b></span></li>
   </ul>
-  <div class="note warn">No individual messages will be sent. Check the KNRUHS website regularly for the merit list and web-option schedule.</div>
+  <div class="note warn">No individual messages will be sent. Check the KNRUHS website (Admission Notification) regularly for the next phase.</div>
+</section>
+
+<section id="where-telangana-stands">
+  <h2>Where Telangana stands</h2>
+  <p>As of 29 November: both quotas have finished their second phase of allotment.</p>
+  <h3>Government (competent authority) quota</h3>
+  <p>Phase 1 allotted 1,350 seats on 16 Nov. 1,038 of those candidates joined and stayed, 243 were upgraded in Phase 2 and 69 did not report. Phase 2 (25 Nov) gave 237 fresh seats, so 1,518 candidates now hold a seat. Report by <b>30 Nov, 2 PM</b>.</p>
+  <h3>Management quota (MQ1, MQ2 NRI)</h3>
+  <p>Phase 1 allotted 461 seats on 20 Nov: 295 kept them, 78 were upgraded and 88 did not report. The revised Phase 2 allotment (28 Nov) gave 140 fresh seats, so 513 now hold a seat. Report by <b>4 Dec, 2 PM</b>.</p>
+  <div class="note">Only candidates who joined a Phase 1 seat (and those who exercised options in Phase 1) could take part in Phase 2. Seats are allotted on NEET-PG All India rank; several candidates were added to the merit lists by court order.</div>
 </section>
 
 <section id="eligible">
@@ -265,7 +284,7 @@ footer{color:var(--muted);font-size:13px;margin-top:24px;text-align:center}
   </ul>
   <p style="margin-top:14px">
     <a class="btn" href="https://tspgmed.tsche.in" target="_blank" rel="noopener">Apply: tspgmed.tsche.in</a>
-    <a class="btn" href="http://knruhs.telangana.gov.in" target="_blank" rel="noopener">KNRUHS website</a>
+    <a class="btn" href="https://www.knruhs.telangana.gov.in/admission-notification/" target="_blank" rel="noopener">KNRUHS admission notifications</a>
   </p>
 </section>
 
@@ -277,11 +296,11 @@ footer{color:var(--muted);font-size:13px;margin-top:24px;text-align:center}
 <script>
 (function(){
   // Countdown
-  var end = new Date("2026-10-23T16:00:00+05:30").getTime();
+  var end = new Date("2026-11-30T14:00:00+05:30").getTime();
   var el = document.getElementById("cdText");
   function tick(){
     var ms = end - Date.now();
-    if (ms <= 0){ el.textContent = "Applications closed"; return; }
+    if (ms <= 0){ el.textContent = "Reporting closed"; return; }
     var d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5), m = Math.floor(ms%36e5/6e4);
     el.textContent = (d ? d + "d " : "") + h + "h " + m + "m left";
   }

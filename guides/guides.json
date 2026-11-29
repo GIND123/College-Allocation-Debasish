@@ -1240,12 +1240,12 @@
       "slug": "telangana",
       "file": "telangana.html",
       "region": "Telangana",
-      "title": "Telangana PG medical 2026-27: KNRUHS Competent Authority Quota",
+      "title": "Telangana PG medical 2026-27: KNRUHS government and management quota",
       "label": "KNRUHS admission guide",
       "authority": "KNRUHS · Competent Authority Quota",
       "summary": "Dates, eligibility, NEET-PG cut-offs, reservations, fees, bonds and documents for KNRUHS.",
-      "asOf": "2026-10-14",
-      "official": "https://tspgmed.tsche.in",
+      "asOf": "2026-11-29",
+      "official": "https://www.knruhs.telangana.gov.in/admission-notification/",
       "dates": [
         {
           "what": "Online application and certificate upload",
@@ -1259,20 +1259,52 @@
           "to": "2026-10-30T16:00:00+05:30"
         },
         {
-          "what": "Merit lists and web options",
-          "when": "To be notified on knruhs.telangana.gov.in",
-          "label": "Awaited"
+          "what": "Government quota final merit list and seat matrices",
+          "when": "13 Nov · 3,611 candidates, 1,908 seats",
+          "on": "2026-11-13T00:00:00+05:30"
         },
         {
           "what": "Government quota Phase 1 allotment",
-          "when": "Web options 13–15 Nov, 2 pm · college-wise allotment 16 Nov (revised the same day) · report by 19 Nov, 4 pm",
+          "when": "Web options 13–15 Nov, 2 pm · allotment 16 Nov (revised the same day): 1,350 · report by 19 Nov, 4 pm",
           "from": "2026-11-13T14:00:00+05:30",
           "to": "2026-11-19T16:00:00+05:30"
         },
         {
-          "what": "Management quota Round 1 provisional merit list",
-          "when": "15 Nov · grievances by email until 16 Nov, 6 pm",
-          "on": "2026-11-15T00:00:00+05:30"
+          "what": "Management quota final merit list and seat matrix",
+          "when": "18 Nov · 1,612 candidates, 977 seats",
+          "on": "2026-11-18T00:00:00+05:30"
+        },
+        {
+          "what": "Management quota Phase 1 allotment",
+          "when": "Web options 19 Nov, 6 am – 20 Nov, 2 pm · allotment 20 Nov: 461 · report by 26 Nov, 4 pm",
+          "from": "2026-11-19T06:00:00+05:30",
+          "to": "2026-11-26T16:00:00+05:30"
+        },
+        {
+          "what": "Government quota Phase 2 allotment",
+          "when": "Web options 24 Nov, 6 am – 25 Nov, 12 noon · allotment 25 Nov · report by 30 Nov, 2 pm",
+          "from": "2026-11-24T06:00:00+05:30",
+          "to": "2026-11-30T14:00:00+05:30"
+        },
+        {
+          "what": "Management quota Phase 2 allotment",
+          "when": "Web options 27 Nov, 6 am – 28 Nov, 11 am · revised allotment 28 Nov · report by 4 Dec, 2 pm",
+          "from": "2026-11-27T06:00:00+05:30",
+          "to": "2026-12-04T14:00:00+05:30"
+        }
+      ],
+      "links": [
+        {
+          "label": "KNRUHS admission notifications",
+          "href": "https://www.knruhs.telangana.gov.in/admission-notification/"
+        },
+        {
+          "label": "Web options: government quota",
+          "href": "https://tspgmed.tsche.in"
+        },
+        {
+          "label": "Web options: management quota",
+          "href": "https://pvttspgmed.tsche.in"
         }
       ]
     },
@@ -4223,6 +4255,150 @@
       "date": "2026-11-27",
       "kind": "Allotment",
       "kb": 161
+    },
+    {
+      "region": "Telangana",
+      "title": "Government (competent authority) quota: final merit list",
+      "file": "telangana/cq-final-merit-list.pdf",
+      "date": "2026-11-13",
+      "kind": "Merit list",
+      "kb": 675
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: non-service, clinical (degree and diploma)",
+      "file": "telangana/cq-seat-matrix-nonservice-clinical.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 890
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: non-service, non-clinical",
+      "file": "telangana/cq-seat-matrix-nonservice-nonclinical.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 583
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: service (in-service), clinical",
+      "file": "telangana/cq-seat-matrix-service-clinical.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 702
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: service (in-service), non-clinical",
+      "file": "telangana/cq-seat-matrix-service-nonclinical.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 565
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: minority colleges, non-service",
+      "file": "telangana/cq-seat-matrix-minority-nonservice.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 247
+    },
+    {
+      "region": "Telangana",
+      "title": "Seat matrix: minority colleges, service",
+      "file": "telangana/cq-seat-matrix-minority-service.pdf",
+      "date": "2026-11-13",
+      "kind": "Seat matrix",
+      "kb": 245
+    },
+    {
+      "region": "Telangana",
+      "title": "Fee structure for PG medical courses in private colleges, block period 2026–2029",
+      "file": "telangana/fee-structure-2026-29.pdf",
+      "date": "2026-11-13",
+      "kind": "Notice",
+      "kb": 2488
+    },
+    {
+      "region": "Telangana",
+      "title": "Government quota: college-wise revised allotment, Phase 1",
+      "file": "telangana/cq-phase1-allotment.pdf",
+      "date": "2026-11-16",
+      "kind": "Allotment",
+      "kb": 608
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: final merit list",
+      "file": "telangana/mq-final-merit-list.pdf",
+      "date": "2026-11-18",
+      "kind": "Merit list",
+      "kb": 447
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: seat matrix for Phase 1 (MQ1 local and unreserved, MQ2, MQ3)",
+      "file": "telangana/mq-seat-matrix-phase1.pdf",
+      "date": "2026-11-18",
+      "kind": "Seat matrix",
+      "kb": 531
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: college-wise allotment, Phase 1",
+      "file": "telangana/mq-phase1-allotment.pdf",
+      "date": "2026-11-20",
+      "kind": "Allotment",
+      "kb": 228
+    },
+    {
+      "region": "Telangana",
+      "title": "Government quota: vacancies for Phase 2",
+      "file": "telangana/cq-phase2-vacancies.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 837
+    },
+    {
+      "region": "Telangana",
+      "title": "Government quota: web options for Phase 2 (24 Nov, 6 am – 25 Nov, 12 noon) and who may take part",
+      "file": "telangana/cq-phase2-web-options.pdf",
+      "date": "2026-11-23",
+      "kind": "Notice",
+      "kb": 518
+    },
+    {
+      "region": "Telangana",
+      "title": "Government quota: college-wise allotment after Phase 2 (report by 30 Nov, 2 pm)",
+      "file": "telangana/cq-phase2-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 493
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: vacancies for Phase 2",
+      "file": "telangana/mq-phase2-vacancies.pdf",
+      "date": "2026-11-27",
+      "kind": "Seat matrix",
+      "kb": 494
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: web options for Phase 2 (27 Nov, 6 am – 28 Nov, 11 am)",
+      "file": "telangana/mq-phase2-web-options.pdf",
+      "date": "2026-11-27",
+      "kind": "Notice",
+      "kb": 467
+    },
+    {
+      "region": "Telangana",
+      "title": "Management quota: college-wise revised allotment after Phase 2 (report by 4 Dec, 2 pm)",
+      "file": "telangana/mq-phase2-revised-allotment.pdf",
+      "date": "2026-11-28",
+      "kind": "Allotment",
+      "kb": 240
     }
   ],
   "updates": [
@@ -5299,6 +5475,26 @@
       "region": "Jharkhand",
       "text": "Round 2 state quota allotment: 57 seats, 44 fresh and 13 moved up from a Round 1 seat. Verification and admission until 30 Nov.",
       "link": "/analysis?r=jharkhand&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Telangana",
+      "text": "Government quota Phase 2 allotment: 1,518 candidates hold a seat (237 fresh, 243 upgraded, 1,038 kept their Phase 1 seat). Report by 30 Nov, 2 pm.",
+      "doc": "telangana/cq-phase2-allotment.pdf",
+      "link": "/analysis?r=telangana&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-28",
+      "region": "Telangana",
+      "text": "Management quota Phase 2 revised allotment: 513 hold a seat (140 fresh, 78 upgraded, 295 kept their Phase 1 seat). Report by 4 Dec, 2 pm.",
+      "doc": "telangana/mq-phase2-revised-allotment.pdf",
+      "link": "/analysis?r=telangana&l=allotment-mq-round-2"
+    },
+    {
+      "date": "2026-11-20",
+      "region": "Telangana",
+      "text": "Management quota Phase 1 allotment (461 seats) after the final merit list (1,612 candidates) and seat matrix (977 seats) of 18 Nov.",
+      "link": "/analysis?r=telangana&l=allotment-mq-round-1"
     }
   ],
   "highlight": {
@@ -5439,9 +5635,9 @@
       "asOf": "2026-11-17"
     },
     "Telangana": {
-      "stage": "Round 1",
-      "note": "Government quota Phase 1 allotment out 16 Nov (revised); report by 19 Nov, 4 pm.",
-      "asOf": "2026-11-17"
+      "stage": "Round 2",
+      "note": "Phase 2 allotments out: government quota 25 Nov (report by 30 Nov), management quota 28 Nov (report by 4 Dec).",
+      "asOf": "2026-11-29"
     },
     "Manipur": {
       "stage": "Round 1",
@@ -6163,6 +6359,79 @@
       "date": "2026-11-27",
       "doc": "punjab/round2-revised-allotment.pdf",
       "file": "punjab/allotment-round2.json"
+    },
+    {
+      "id": "merit-list-2026",
+      "region": "Telangana",
+      "kind": "merit",
+      "title": "Final merit lists: government (competent authority) quota and management quota",
+      "date": "2026-11-18",
+      "doc": "telangana/cq-final-merit-list.pdf",
+      "file": "telangana/merit-list-2026.json"
+    },
+    {
+      "id": "seat-matrix-round-1",
+      "region": "Telangana",
+      "kind": "seats",
+      "round": "Round 1",
+      "title": "Phase 1 seat matrix: government quota (13 Nov) and management quota (18 Nov)",
+      "date": "2026-11-18",
+      "doc": "telangana/cq-seat-matrix-nonservice-clinical.pdf",
+      "file": "telangana/seat-matrix-round1.json"
+    },
+    {
+      "id": "allotment-round-1",
+      "region": "Telangana",
+      "kind": "allotment",
+      "round": "Round 1",
+      "title": "Phase 1 allotment: government quota (revised)",
+      "short": "Phase 1 allotment: government quota",
+      "date": "2026-11-16",
+      "doc": "telangana/cq-phase1-allotment.pdf",
+      "file": "telangana/allotment-round1.json"
+    },
+    {
+      "id": "allotment-mq-round-1",
+      "region": "Telangana",
+      "kind": "allotment",
+      "round": "Round 1",
+      "title": "Phase 1 allotment: management quota",
+      "short": "Phase 1 allotment: management quota",
+      "date": "2026-11-20",
+      "doc": "telangana/mq-phase1-allotment.pdf",
+      "file": "telangana/allotment-mq-round1.json"
+    },
+    {
+      "id": "seat-matrix-round-2",
+      "region": "Telangana",
+      "kind": "seats",
+      "round": "Round 2",
+      "title": "Phase 2 vacancies: government quota (23 Nov) and management quota (27 Nov)",
+      "date": "2026-11-27",
+      "doc": "telangana/cq-phase2-vacancies.pdf",
+      "file": "telangana/seat-matrix-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Telangana",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Phase 2 allotment: government quota",
+      "short": "Phase 2 allotment: government quota",
+      "date": "2026-11-25",
+      "doc": "telangana/cq-phase2-allotment.pdf",
+      "file": "telangana/allotment-round2.json"
+    },
+    {
+      "id": "allotment-mq-round-2",
+      "region": "Telangana",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Phase 2 revised allotment: management quota",
+      "short": "Phase 2 allotment: management quota",
+      "date": "2026-11-28",
+      "doc": "telangana/mq-phase2-revised-allotment.pdf",
+      "file": "telangana/allotment-mq-round2.json"
     }
   ],
   "bonds": {

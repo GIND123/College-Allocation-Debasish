@@ -264,6 +264,14 @@ From the client's 29 Nov folder, Round 2 allotments checked against each state's
 - **West Bengal** (26 Nov; 982): 392 fresh, 174 upgraded, 416 keeping their Round 1 seat, every one equal to it. Courses are matched to the Round 2 matrix's codes; four held only from Round 1 use Round 1's.
 - **Punjab** (27 Nov, revised; 350): Round 2 took fresh registrations, so its merit numbers are new. Candidates are linked to the Round 1 list by registration id, and their roll numbers all match. "Allotted" is the Round 2 seat and "Shifted" the seat left behind; that seat is the Round 1 seat for 105 of the 111 movers. The PDF breaks words anywhere, so courses are matched by their letters against the vacancy list's names.
 
+**Telangana** (29 Nov), from the KNRUHS admission notifications (the client sent only the site's link). KNRUHS runs two quotas in "phases" (shown as rounds), all ranked by NEET AIR:
+
+- Government (competent authority) quota: final merit list (3,611, plus 9 added by court order), the Phase 1 seat matrix (1,908; it matches each file's own per-course "net group" totals), the Phase 1 allotment (1,350), the Phase 2 vacancies (761) and the Phase 2 allotment (1,518: 1,038 kept, 243 upgraded, 237 fresh). The 69 who left are the official not-reported list.
+- Management quota: final merit list (1,612), seat matrix (977), Phase 1 allotment (461), Phase 2 vacancies (742) and revised Phase 2 allotment (513: 295 kept, 78 upgraded, 140 fresh; the 88 who left match the not-reported list).
+- Phase 2 rows are linked to Phase 1 by NEET roll number. Allotment files keep neither names nor roll numbers.
+
+Allotment analysis keeps separately numbered merit lists apart: a Direct / In-service tab (Odisha numbers its in-service list from 1) and, for UP, an MD/MS / DNB merit list tab. `streamOf()` in `public/js/app.js` decides which a row belongs to.
+
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
 
 ## Seat matrix of India (`/seats`)
