@@ -1552,6 +1552,67 @@
           "to": "2026-12-18T16:00:00+05:30"
         }
       ]
+    },
+    {
+      "slug": "haryana",
+      "file": "haryana.html",
+      "region": "Haryana",
+      "title": "Haryana PG counselling 2026, explained",
+      "label": "Counselling guide",
+      "authority": "Pt. B.D. Sharma UHS, Rohtak, for DMER Haryana · State, in-service, management, NRI and minority quota",
+      "summary": "Where counselling stands, how seats are shared, qualifying cut-offs, how the rounds work and what to carry.",
+      "asOf": "2026-11-29",
+      "official": "https://hry.online-counselling.co.in/",
+      "links": [
+        {
+          "label": "Counselling portal",
+          "href": "https://hry.online-counselling.co.in/"
+        },
+        {
+          "label": "UHSR Rohtak",
+          "href": "https://www.uhsr.ac.in/"
+        }
+      ],
+      "dates": [
+        {
+          "what": "Round 1 registration and choices",
+          "when": "Until 11 Nov, 11:59 pm",
+          "to": "2026-11-11T23:59:00+05:30"
+        },
+        {
+          "what": "Round 1 allotment",
+          "when": "12 Nov · 544 seats · eligible list after document verification 17 Nov",
+          "on": "2026-11-12T00:00:00+05:30"
+        },
+        {
+          "what": "Round 2 registration, choices and willingness to upgrade",
+          "when": "18–23 Nov, 11:59 pm",
+          "from": "2026-11-18T00:00:00+05:30",
+          "to": "2026-11-23T23:59:00+05:30"
+        },
+        {
+          "what": "Round 2 allotment",
+          "when": "25 Nov · 306: 276 fresh, 30 upgraded",
+          "on": "2026-11-25T00:00:00+05:30"
+        },
+        {
+          "what": "Round 2 tuition fee online",
+          "when": "25 Nov – 27 Nov, 8 pm",
+          "from": "2026-11-25T00:00:00+05:30",
+          "to": "2026-11-27T20:00:00+05:30"
+        },
+        {
+          "what": "Round 2 document verification at UHSR Rohtak",
+          "when": "28 Nov (by category) and 30 Nov (management quota, 9 am – 12 noon)",
+          "from": "2026-11-28T09:00:00+05:30",
+          "to": "2026-11-30T12:00:00+05:30"
+        },
+        {
+          "what": "Round 2 last date to join",
+          "when": "30 Nov, 4 pm",
+          "to": "2026-11-30T16:00:00+05:30"
+        }
+      ]
     }
   ],
   "compare": {
@@ -4399,6 +4460,118 @@
       "date": "2026-11-28",
       "kind": "Allotment",
       "kb": 240
+    },
+    {
+      "region": "Haryana",
+      "title": "Revised public notice: PG Round 1 schedule (UHSR, 6 Nov)",
+      "file": "haryana/round1-schedule.pdf",
+      "date": "2026-11-06",
+      "kind": "Notice",
+      "kb": 305
+    },
+    {
+      "region": "Haryana",
+      "title": "College- and specialty-wise tentative distribution of MD/MS seats (government)",
+      "file": "haryana/md-ms-seat-distribution.pdf",
+      "date": "2026-11-05",
+      "kind": "Seat matrix",
+      "kb": 150
+    },
+    {
+      "region": "Haryana",
+      "title": "Specialty-wise new seat distribution: post-MBBS DNB courses (government)",
+      "file": "haryana/dnb-seat-distribution.pdf",
+      "date": "2026-11-05",
+      "kind": "Seat matrix",
+      "kb": 232
+    },
+    {
+      "region": "Haryana",
+      "title": "Specialty-wise new seat distribution: post-MBBS diploma courses (government)",
+      "file": "haryana/diploma-seat-distribution.pdf",
+      "date": "2026-11-05",
+      "kind": "Seat matrix",
+      "kb": 233
+    },
+    {
+      "region": "Haryana",
+      "title": "MS Orthopaedics seats at Maharaja Agrasen Medical College, Hisar",
+      "file": "haryana/mamc-orthopaedics-seats.pdf",
+      "date": "2026-11-06",
+      "kind": "Seat matrix",
+      "kb": 105
+    },
+    {
+      "region": "Haryana",
+      "title": "Tentative seat matrix for Round 1 (757 seats, 11 Nov)",
+      "file": "haryana/round1-seat-matrix.pdf",
+      "date": "2026-11-11",
+      "kind": "Seat matrix",
+      "kb": 998
+    },
+    {
+      "region": "Haryana",
+      "title": "Round 1 provisional allotment (544, 12 Nov)",
+      "file": "haryana/round1-allotment.pdf",
+      "date": "2026-11-12",
+      "kind": "Allotment",
+      "kb": 734
+    },
+    {
+      "region": "Haryana",
+      "title": "Fee structure: private colleges, Indian and NRI fees",
+      "file": "haryana/fee-structure.pdf",
+      "date": "2026-11-12",
+      "kind": "Notice",
+      "kb": 90
+    },
+    {
+      "region": "Haryana",
+      "title": "Round 1: provisional eligible candidates after document verification (17 Nov)",
+      "file": "haryana/round1-eligible-after-verification.pdf",
+      "date": "2026-11-17",
+      "kind": "Notice",
+      "kb": 66
+    },
+    {
+      "region": "Haryana",
+      "title": "Public notice: Round 2 counselling schedule (17 Nov)",
+      "file": "haryana/round2-schedule.pdf",
+      "date": "2026-11-17",
+      "kind": "Notice",
+      "kb": 327
+    },
+    {
+      "region": "Haryana",
+      "title": "MD Hospital Administration seat at PGIMS Rohtak added for Round 2",
+      "file": "haryana/round2-hospital-administration-seat.pdf",
+      "date": "2026-11-19",
+      "kind": "Seat matrix",
+      "kb": 109
+    },
+    {
+      "region": "Haryana",
+      "title": "Tentative seat matrix for Round 2 (509 vacant seats, 23 Nov)",
+      "file": "haryana/round2-seat-matrix.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 109
+    },
+    {
+      "region": "Haryana",
+      "title": "Round 2 provisional allotment after grievances (306, 25 Nov)",
+      "file": "haryana/round2-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 511
+    },
+    {
+      "region": "Haryana",
+      "title": "Revised notice: Round 2 fee deposit, document verification (28 and 30 Nov) and joining by 30 Nov",
+      "file": "haryana/round2-fee-and-verification.pdf",
+      "date": "2026-11-25",
+      "kind": "Notice",
+      "kb": 209
     }
   ],
   "updates": [
@@ -5495,6 +5668,20 @@
       "region": "Telangana",
       "text": "Management quota Phase 1 allotment (461 seats) after the final merit list (1,612 candidates) and seat matrix (977 seats) of 18 Nov.",
       "link": "/analysis?r=telangana&l=allotment-mq-round-1"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Haryana",
+      "text": "Round 2 allotment: 306 seats changed hands, 276 fresh and 30 upgraded. Pay the fee by 27 Nov, verify documents at Rohtak on 28 or 30 Nov, join by 30 Nov, 4 pm.",
+      "doc": "haryana/round2-allotment.pdf",
+      "link": "/analysis?r=haryana&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-23",
+      "region": "Haryana",
+      "text": "Round 2 tentative seat matrix: 509 vacant seats.",
+      "doc": "haryana/round2-seat-matrix.pdf",
+      "link": "/roadmap/haryana/round-2"
     }
   ],
   "highlight": {
@@ -5650,9 +5837,9 @@
       "asOf": "2026-11-28"
     },
     "Haryana": {
-      "stage": "Round 1",
-      "note": "Eligible list after document verification out 17 Nov; join the allotted college by 18 Nov, 4 pm.",
-      "asOf": "2026-11-17"
+      "stage": "Round 2",
+      "note": "Round 2 allotment out 25 Nov (306); document verification 28 and 30 Nov; join by 30 Nov, 4 pm.",
+      "asOf": "2026-11-29"
     },
     "Arunachal Pradesh": {
       "stage": "Round 1",
@@ -6432,6 +6619,46 @@
       "date": "2026-11-28",
       "doc": "telangana/mq-phase2-revised-allotment.pdf",
       "file": "telangana/allotment-mq-round2.json"
+    },
+    {
+      "id": "seat-matrix-round-1",
+      "region": "Haryana",
+      "kind": "seats",
+      "round": "Round 1",
+      "title": "Round 1 tentative seat matrix",
+      "date": "2026-11-11",
+      "doc": "haryana/round1-seat-matrix.pdf",
+      "file": "haryana/seat-matrix-round1.json"
+    },
+    {
+      "id": "allotment-round-1",
+      "region": "Haryana",
+      "kind": "allotment",
+      "round": "Round 1",
+      "title": "Round 1 provisional allotment",
+      "date": "2026-11-12",
+      "doc": "haryana/round1-allotment.pdf",
+      "file": "haryana/allotment-round1.json"
+    },
+    {
+      "id": "seat-matrix-round-2",
+      "region": "Haryana",
+      "kind": "seats",
+      "round": "Round 2",
+      "title": "Round 2 tentative seat matrix (vacant seats)",
+      "date": "2026-11-23",
+      "doc": "haryana/round2-seat-matrix.pdf",
+      "file": "haryana/seat-matrix-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Haryana",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 provisional allotment",
+      "date": "2026-11-25",
+      "doc": "haryana/round2-allotment.pdf",
+      "file": "haryana/allotment-round2.json"
     }
   ],
   "bonds": {

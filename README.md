@@ -270,6 +270,14 @@ From the client's 29 Nov folder, Round 2 allotments checked against each state's
 - Management quota: final merit list (1,612), seat matrix (977), Phase 1 allotment (461), Phase 2 vacancies (742) and revised Phase 2 allotment (513: 295 kept, 78 upgraded, 140 fresh; the 88 who left match the not-reported list).
 - Phase 2 rows are linked to Phase 1 by NEET roll number. Allotment files keep neither names nor roll numbers.
 
+**Haryana** (29 Nov, the client's 27.11 folder; dmer.haryana.gov.in refuses connections and the counselling portal is a login app):
+
+- Round 1 seat matrix: 757, matching the printed total and every row's total.
+- Round 1 allotment: 544. Two rows print only "College", the end of the name; they are Maharaja Agrasen Medical College, the only college whose name ends that way, and its seats confirm it.
+- Round 2 vacant seats: 509.
+- Round 2 allotment: 306 seats that changed hands, 276 fresh and 30 upgraded. It lists only changes, and every upgrade's printed Round 1 seat matches the Round 1 list. Where Round 2 allotted more than the vacancy list shows (22 groups), each is a seat freed during the round itself.
+- Category codes: IS = in-service (HCMS), IP = institutional preference, ESM FF = ex-servicemen and freedom fighters, SC = other SC (OSC), SCD = deprived SC. There is a guide, `guides/haryana.html`. No merit list is published.
+
 Allotment analysis keeps separately numbered merit lists apart: a Direct / In-service tab (Odisha numbers its in-service list from 1) and, for UP, an MD/MS / DNB merit list tab. `streamOf()` in `public/js/app.js` decides which a row belongs to.
 
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
