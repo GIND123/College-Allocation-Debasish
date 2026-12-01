@@ -514,7 +514,7 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.deepEqual([by3('Clear vacancy') + by3('Newly added') - 2, by3('Newly added'), by3('Virtual vacancy')], [10382, 11, 21095]);
   // rank journey: AIR 42 took a seat in Odisha's Round 1
   const j = (await b('/api/journey')).json;
-  assert.equal(j.sets.length, 34, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
+  assert.equal(j.sets.length, 35, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
   // 29 Nov: Round 2 allotments, each checked against its Round 1 list
   const moves = async (r, id) => { const o = {}; for (const x of (await b(`/api/regions/${r}/data/${id}`)).json.rows) o[x.move] = (o[x.move] || 0) + 1; return o; };
   assert.deepEqual(await moves('bihar', 'allotment-round-2'), { 'Fresh allotment': 187, Upgraded: 127, 'Kept Round 1 seat': 264 });
@@ -525,6 +525,8 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   // 1 Dec: Tamil Nadu Round 2, every "allotted from" seat checked against the Round 1 list
   assert.deepEqual(await moves('tamil-nadu', 'allotment-round-2'), { 'Kept Round 1 seat': 691, Upgraded: 262, 'Fresh allotment': 1092 });
   assert.deepEqual(await moves('karnataka', 'allotment-round-2'), { 'Kept Round 1 seat (reported)': 133, 'Same seat as Round 1': 526, Upgraded: 1593, 'Fresh allotment': 1280 });
+  assert.deepEqual(await moves('maharashtra', 'allotment-round-2'), { 'Kept Round 1 seat (no new preferences)': 21, 'Kept Round 1 seat (no change)': 461, 'Kept Round 1 seat (retained)': 57, Upgraded: 643, 'Fresh allotment': 736, 'Same seat as Round 1': 77 });
+  assert.equal(sum((await b('/api/regions/maharashtra/data/seat-matrix-round-2')).json.rows), 1880);
   // 29 Nov: Telangana (KNRUHS), government and management quota, as printed; Phase 2 checked against Phase 1 by roll number
   const tm = (await b('/api/regions/telangana/data/merit-list-2026')).json.lists;
   assert.deepEqual(tm.map(l => l.rows.filter(r => r.ranks.UR).length), [3611, 1612]);
