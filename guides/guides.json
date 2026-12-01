@@ -4745,6 +4745,22 @@
       "date": "2026-11-25",
       "kind": "Allotment",
       "kb": 422
+    },
+    {
+      "region": "Rajasthan",
+      "title": "Revised provisional Round 2 seat allotment, after grievances (25 Nov)",
+      "file": "rajasthan/round2-revised-provisional-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 1803
+    },
+    {
+      "region": "Rajasthan",
+      "title": "Service bond by specialty, government and RajMES colleges (DME Rajasthan): ₹1.5 crore, ₹1 crore, ₹50 lakh or ₹25 lakh",
+      "file": "rajasthan/service-bond-by-specialty.pdf",
+      "date": "2026-11-25",
+      "kind": "Notice",
+      "kb": 1993
     }
   ],
   "updates": [
@@ -5896,6 +5912,13 @@
       "text": "CAP Round 2 seat matrix: 1,880 seats; choice filling 22–24 Nov. Round 3: registration 2–4 Dec, choices 10–12 Dec, selection list 14 Dec.",
       "doc": "maharashtra/notice-05-cap-round2-round3-schedule.pdf",
       "link": "/roadmap/maharashtra/round-2"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Rajasthan",
+      "text": "Revised provisional Round 2 seat allotment after grievances: 1,414 candidates, 447 fresh, 331 upgraded, 446 retaining their Round 1 seat and 190 who did not opt for an upgrade. New seats at GMC Alwar, GMC Sikar, JIET Jodhpur and Vyas Jodhpur.",
+      "doc": "rajasthan/round2-revised-provisional-allotment.pdf",
+      "link": "/analysis?r=rajasthan&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -5992,8 +6015,8 @@
     },
     "Rajasthan": {
       "stage": "Round 2",
-      "note": "Round 2 seat matrix out 14 Nov; merit list 20 Nov, choices until 21 Nov.",
-      "asOf": "2026-11-19"
+      "note": "Revised provisional Round 2 allotment out 25 Nov (1,414).",
+      "asOf": "2026-12-01"
     },
     "Sikkim": {
       "stage": "Round 2",
@@ -6923,6 +6946,16 @@
       "date": "2026-11-25",
       "doc": "maharashtra/cap-round2-selection-list.pdf",
       "file": "maharashtra/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Rajasthan",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Revised provisional Round 2 seat allotment",
+      "date": "2026-11-25",
+      "doc": "rajasthan/round2-revised-provisional-allotment.pdf",
+      "file": "rajasthan/allotment-round2.json"
     }
   ],
   "bonds": {
@@ -7163,7 +7196,8 @@
         "penalty": "₹50 lakh",
         "official": "2 years of government service; ₹25 lakh to ₹1.5 crore by branch (non-service), ₹80 lakh for in-service (5 years). Seat-leaving bond ₹10 lakh.",
         "slug": "rajasthan-bond",
-        "check": "differs"
+        "check": "differs",
+        "doc": "rajasthan/service-bond-by-specialty.pdf"
       },
       {
         "state": "Tamil Nadu",
