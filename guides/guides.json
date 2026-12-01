@@ -4761,6 +4761,54 @@
       "date": "2026-11-25",
       "kind": "Notice",
       "kb": 1993
+    },
+    {
+      "region": "Gujarat",
+      "title": "Round 2 provisional merit-wise allotment (MD/MS/diploma/DNB)",
+      "file": "gujarat/round2-meritwise-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 368
+    },
+    {
+      "region": "Gujarat",
+      "title": "Round 2 provisional allotment, institute- and branch-wise",
+      "file": "gujarat/round2-institute-wise-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 456
+    },
+    {
+      "region": "Gujarat",
+      "title": "Non-converted vacant seats after Round 2 (reserved categories, NRI, PwD, in-service, institutional)",
+      "file": "gujarat/vacant-seats-after-round2.pdf",
+      "date": "2026-11-25",
+      "kind": "Seat matrix",
+      "kb": 139
+    },
+    {
+      "region": "Gujarat",
+      "title": "Round 1 cancelled seats list (75, 23 Nov)",
+      "file": "gujarat/round1-cancelled-seats.pdf",
+      "date": "2026-11-23",
+      "kind": "Allotment",
+      "kb": 275
+    },
+    {
+      "region": "Gujarat",
+      "title": "Instructions for the state counselling rounds 2026-27",
+      "file": "gujarat/instructions-state-counselling-rounds.pdf",
+      "date": "2026-11-25",
+      "kind": "Notice",
+      "kb": 2537
+    },
+    {
+      "region": "Gujarat",
+      "title": "Process of online admission (PG)",
+      "file": "gujarat/process-of-online-admission.pdf",
+      "date": "2026-11-25",
+      "kind": "Notice",
+      "kb": 363
     }
   ],
   "updates": [
@@ -5919,6 +5967,20 @@
       "text": "Revised provisional Round 2 seat allotment after grievances: 1,414 candidates, 447 fresh, 331 upgraded, 446 retaining their Round 1 seat and 190 who did not opt for an upgrade. New seats at GMC Alwar, GMC Sikar, JIET Jodhpur and Vyas Jodhpur.",
       "doc": "rajasthan/round2-revised-provisional-allotment.pdf",
       "link": "/analysis?r=rajasthan&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Gujarat",
+      "text": "Round 2 provisional allotment: 2,490 candidates, 664 fresh, 848 upgraded, 829 keeping their Round 1 seat and 149 allotted it again. Banas Medical College, Palanpur, appears for the first time. Vacant seats after Round 2 published.",
+      "doc": "gujarat/round2-meritwise-allotment.pdf",
+      "link": "/analysis?r=gujarat&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-23",
+      "region": "Gujarat",
+      "text": "Round 1 cancelled seats list: 75 candidates gave up their Round 1 seat. They are marked in the Round 1 allotment and the rank trail.",
+      "doc": "gujarat/round1-cancelled-seats.pdf",
+      "link": "/analysis?r=gujarat&l=allotment-round-1"
     }
   ],
   "highlight": {
@@ -5975,8 +6037,8 @@
     },
     "Gujarat": {
       "stage": "Round 2",
-      "note": "Round 2 provisional merit lists out 18 Nov.",
-      "asOf": "2026-11-19"
+      "note": "Round 2 provisional allotment out (2,490); vacant seats after Round 2 published.",
+      "asOf": "2026-12-01"
     },
     "Himachal Pradesh": {
       "stage": "Round 2",
@@ -6956,6 +7018,16 @@
       "date": "2026-11-25",
       "doc": "rajasthan/round2-revised-provisional-allotment.pdf",
       "file": "rajasthan/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Gujarat",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 provisional merit-wise allotment",
+      "date": "2026-11-25",
+      "doc": "gujarat/round2-meritwise-allotment.pdf",
+      "file": "gujarat/allotment-round2.json"
     }
   ],
   "bonds": {
