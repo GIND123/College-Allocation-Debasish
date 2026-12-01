@@ -278,6 +278,22 @@ From the client's 29 Nov folder, Round 2 allotments checked against each state's
 - Round 2 allotment: 306 seats that changed hands, 276 fresh and 30 upgraded. It lists only changes, and every upgrade's printed Round 1 seat matches the Round 1 list. Where Round 2 allotted more than the vacancy list shows (22 groups), each is a seat freed during the round itself.
 - Category codes: IS = in-service (HCMS), IP = institutional preference, ESM FF = ex-servicemen and freedom fighters, SC = other SC (OSC), SCD = deprived SC. There is a guide, `guides/haryana.html`. No merit list is published.
 
+**1 Dec: the client's 30.11 folder and the backlog of the 25.11 and 28.11 folders.** Each list is checked against its printed totals and against Round 1. Scripts are in the scratchpad (`dec1/`).
+
+- **All India Round 3 seat matrix:** clear vacancies (10,382), newly added seats (11; 2 of them not in the clear list) and virtual vacancies (21,095), each seat marked by `source`. The guide and dates follow MCC's 16 Nov schedule and the Round 3 registration extension.
+- **Tamil Nadu Round 2 (24 Nov, 2,045):** the "allotted from" seat is checked against Round 1. New government colleges are read from the course and college text.
+- **Karnataka Round 2 (3,532):** the Round 1 builder is reused; added colleges are named from KEA's fee list of 21 Nov.
+- **Maharashtra:** CAP Round 2 selection list (1,995), whose remarks (No Change / Ret. / No Pref) mean the Round 1 seat was kept, and the Round 2 seat matrix (1,880, as printed; the orphan cell reads "1OP").
+- **Rajasthan Round 2 (1,414):** state merit ranks moved between rounds, so candidates are matched on the All India rank.
+- **Gujarat Round 2 (2,490):** "Adm Round" 01 means the Round 1 seat was kept. The 75 Round 1 cancellations are marked in the Round 1 list, so the rank trail shows them.
+- **Kerala second phase (1,093):** in-service quota codes HQ, MQ and IQ were added.
+- **Andhra Phase II (2,429):** the allotment codes are split on " - ", with an optional PH or MRC tag.
+- **Himachal Round 2:** merit list (826) and allocation (164). Candidates are linked to Round 1 by application number.
+- **Uttarakhand Round 2:** merit list (956), NRI list, and the broadsheet (280), whose official remark decides each move.
+- **MP Round 2 schedule:** a scan, read by eye.
+- **Karnataka in-service lists:** Kannada scans, kept as documents.
+- **Guides:** Tamil Nadu, Maharashtra, Kerala, Himachal, MP and Uttarakhand each got a "Where … stands" section in place of the closed application deadline.
+
 Allotment analysis keeps separately numbered merit lists apart: a Direct / In-service tab (Odisha numbers its in-service list from 1) and, for UP, an MD/MS / DNB merit list tab. `streamOf()` in `public/js/app.js` decides which a row belongs to.
 
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
