@@ -8,7 +8,7 @@
       "label": "MCC counselling guide",
       "authority": "Medical Counselling Committee · AIQ, deemed and central institutes",
       "summary": "Rounds, fees, seat types, PwBD and AFMS rules, with the official schedule pages and the bulletin text.",
-      "asOf": "2026-10-07",
+      "asOf": "2026-12-01",
       "official": "https://mcc.nic.in",
       "dates": [
         {
@@ -29,26 +29,26 @@
           "to": "2026-11-09T11:00:00+05:30"
         },
         {
-          "what": "Resign a Round 1 seat without losing the deposit",
-          "when": "Until 9 Nov, 6 pm · freeze: at the institute · float: online",
-          "to": "2026-11-09T18:00:00+05:30"
-        },
-        {
           "what": "Round 2 registration and payment",
           "when": "7 Nov, 1 pm – 14 Nov, 3 pm · payment until 6 pm",
           "from": "2026-11-07T13:00:00+05:30",
           "to": "2026-11-14T18:00:00+05:30"
         },
         {
-          "what": "Round 2 seat matrix",
-          "when": "10 Nov: 15,387 clear vacancies (3,657 newly added) and 15,396 virtual vacancies · re-issued 11 Nov, 4 pm · newly added seats revised 12 Nov",
-          "on": "2026-11-10T20:00:00+05:30"
+          "what": "Resign a Round 1 seat without losing the deposit",
+          "when": "Until 9 Nov, 6 pm · freeze: at the institute · float: online",
+          "to": "2026-11-09T18:00:00+05:30"
         },
         {
           "what": "Round 2 choice filling and locking",
           "when": "10 Nov – 15 Nov, 11:55 pm (closed) · choices saved but not locked are locked by the system",
           "from": "2026-11-10T13:00:00+05:30",
           "to": "2026-11-15T23:55:00+05:30"
+        },
+        {
+          "what": "Round 2 seat matrix",
+          "when": "10 Nov: 15,387 clear vacancies (3,657 newly added) and 15,396 virtual vacancies · re-issued 11 Nov, 4 pm · newly added seats revised 12 Nov",
+          "on": "2026-11-10T20:00:00+05:30"
         },
         {
           "what": "Round 2 PwD certificate portal (re-opened)",
@@ -67,15 +67,44 @@
           "to": "2026-11-25T22:00:00+05:30"
         },
         {
-          "what": "Round 2 state counselling and joining (revised 17 Nov)",
-          "when": "State Round 2 and the last date of joining: 24 Nov (was 23 Nov) · MCC shares joined candidates' data 25 Nov · may move again while the result is on hold",
-          "on": "2026-11-24T00:00:00+05:30"
+          "what": "Resign a Round 1 or Round 2 seat",
+          "when": "23 Nov, 2 pm – 25 Nov, 6 pm · security deposit forfeited · freeze: at the institute; float: online",
+          "from": "2026-11-23T14:00:00+05:30",
+          "to": "2026-11-25T18:00:00+05:30"
         },
         {
           "what": "Round 3 registration and choices",
-          "when": "26 Nov – 1 Dec · locking closes 2 Dec, 10 am",
+          "when": "26 Nov – 1 Dec · registration extended to 1 Dec, 4 pm (payment until 6 pm) · locking closes 2 Dec, 10 am",
           "from": "2026-11-26T00:00:00+05:30",
           "to": "2026-12-02T10:00:00+05:30"
+        },
+        {
+          "what": "Round 2 state counselling and joining (revised 17 Nov)",
+          "when": "State Round 2 until 24 Nov; last date to join a State Round 2 seat 30 Nov · MCC shared joined candidates' data 25 Nov",
+          "on": "2026-11-30T00:00:00+05:30"
+        },
+        {
+          "what": "Round 3 seat matrix",
+          "when": "30 Nov · 10,382 clear vacancies, 11 newly added seats, 21,095 virtual vacancies",
+          "on": "2026-11-30T00:00:00+05:30"
+        },
+        {
+          "what": "Round 3 result and joining",
+          "when": "Result 4 Dec · join by 12 Dec · Round 3 seats cannot be resigned",
+          "from": "2026-12-04T00:00:00+05:30",
+          "to": "2026-12-12T23:59:00+05:30"
+        },
+        {
+          "what": "State Round 3",
+          "when": "4–12 Dec · last date to join 18 Dec · states share joined candidates' data 19 Dec",
+          "from": "2026-12-04T00:00:00+05:30",
+          "to": "2026-12-18T23:59:00+05:30"
+        },
+        {
+          "what": "Stray vacancy round",
+          "when": "MCC 16–24 Dec · states 22–25 Dec · last date to join 31 Dec",
+          "from": "2026-12-16T00:00:00+05:30",
+          "to": "2026-12-31T23:59:00+05:30"
         }
       ]
     },
@@ -859,7 +888,7 @@
       "label": "State counselling guide",
       "authority": "DMET Odisha · PG Medical Counselling Committee",
       "summary": "Dates, eligibility, the in-service bonus, rounds, mop-up seat order, penalties and valid documents.",
-      "asOf": "2026-10-09",
+      "asOf": "2026-11-28",
       "official": "https://dmetodisha.in",
       "dates": [
         {
@@ -4572,6 +4601,46 @@
       "date": "2026-11-25",
       "kind": "Notice",
       "kb": 209
+    },
+    {
+      "region": "All India",
+      "title": "Round 3 clear vacancy (MD/MS/DNB): 10,382 seats",
+      "file": "mcc/round3-clear-vacancy-2026-11-30.pdf",
+      "date": "2026-11-30",
+      "kind": "Seat matrix",
+      "kb": 3016
+    },
+    {
+      "region": "All India",
+      "title": "Round 3 virtual vacancy (MD/MS/DNB): 21,095 seats",
+      "file": "mcc/round3-virtual-vacancy-2026-11-30.pdf",
+      "date": "2026-11-30",
+      "kind": "Seat matrix",
+      "kb": 4089
+    },
+    {
+      "region": "All India",
+      "title": "Round 3 newly added seats (MD/MS): 11 seats",
+      "file": "mcc/round3-newly-added-seats-2026-11-30.pdf",
+      "date": "2026-11-30",
+      "kind": "Seat matrix",
+      "kb": 428
+    },
+    {
+      "region": "All India",
+      "title": "AIQ and State schedule PG 2026 (16 Nov): Round 3, stray vacancy and joining dates",
+      "file": "mcc/aiq-and-state-schedule-2026-11-16.pdf",
+      "date": "2026-11-16",
+      "kind": "Notice",
+      "kb": 298
+    },
+    {
+      "region": "All India",
+      "title": "Resignation from a Round 1 or Round 2 seat: 23 Nov, 2 pm – 25 Nov, 6 pm (deposit forfeited)",
+      "file": "mcc/resignation-round1-2-2026-11-23.pdf",
+      "date": "2026-11-23",
+      "kind": "Notice",
+      "kb": 421
     }
   ],
   "updates": [
@@ -5682,6 +5751,19 @@
       "text": "Round 2 tentative seat matrix: 509 vacant seats.",
       "doc": "haryana/round2-seat-matrix.pdf",
       "link": "/roadmap/haryana/round-2"
+    },
+    {
+      "date": "2026-11-30",
+      "region": "All India",
+      "text": "Round 3 seat matrix: 10,382 clear vacancies, 11 newly added seats and 21,095 virtual vacancies. Round 3 registration extended to 1 Dec, 4 pm (payment until 6 pm); choice locking closes 2 Dec, 10 am.",
+      "doc": "mcc/round3-clear-vacancy-2026-11-30.pdf",
+      "link": "/roadmap/all-india/round-3"
+    },
+    {
+      "date": "2026-11-23",
+      "region": "All India",
+      "text": "Resignation of a Round 1 or Round 2 seat allowed 23 Nov, 2 pm – 25 Nov, 6 pm, with the security deposit forfeited. Freeze candidates resign at the institute, float candidates online.",
+      "doc": "mcc/resignation-round1-2-2026-11-23.pdf"
     }
   ],
   "highlight": {
@@ -5692,9 +5774,9 @@
   },
   "progress": {
     "All India": {
-      "stage": "Round 2",
-      "note": "Round 2 result out 20 Nov; report by 25 Nov, 10 pm. Round 3 registration from 26 Nov.",
-      "asOf": "2026-11-20"
+      "stage": "Round 3",
+      "note": "Round 3 seat matrix out 30 Nov (10,382 clear, 21,095 virtual). Registration extended to 1 Dec, 4 pm; locking closes 2 Dec, 10 am; result 4 Dec.",
+      "asOf": "2026-12-01"
     },
     "Odisha": {
       "stage": "Round 2",
@@ -6659,6 +6741,16 @@
       "date": "2026-11-25",
       "doc": "haryana/round2-allotment.pdf",
       "file": "haryana/allotment-round2.json"
+    },
+    {
+      "id": "seat-matrix-round-3",
+      "region": "All India",
+      "kind": "seats",
+      "round": "Round 3",
+      "title": "Round 3 seat matrix: clear vacancies, newly added seats and virtual vacancies",
+      "date": "2026-11-30",
+      "doc": "mcc/round3-clear-vacancy-2026-11-30.pdf",
+      "file": "all-india/seat-matrix-round3.json"
     }
   ],
   "bonds": {

@@ -509,6 +509,9 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   const r2 = (await b('/api/regions/all-india/data/seat-matrix-round-2')).json.rows;
   assert.equal(sum(r2), 15387, 'the clear vacancies, newly added seats counted once');
   assert.equal(sum(r2.filter(r => r.source === 'Newly added')), 3468);
+  // 1 Dec: MCC Round 3 seat matrix, every list as printed (clear 10,382; newly added 11, of which 2 are not in the clear list; virtual 21,095)
+  const r3 = (await b('/api/regions/all-india/data/seat-matrix-round-3')).json.rows, by3 = s => sum(r3.filter(r => r.source === s));
+  assert.deepEqual([by3('Clear vacancy') + by3('Newly added') - 2, by3('Newly added'), by3('Virtual vacancy')], [10382, 11, 21095]);
   // rank journey: AIR 42 took a seat in Odisha's Round 1
   const j = (await b('/api/journey')).json;
   assert.equal(j.sets.length, 32, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
