@@ -1193,7 +1193,7 @@
       "label": "GQ and MQ guide",
       "authority": "Selection Committee, DME Chennai · Government and Management quotas",
       "summary": "Government Quota and Management / NRI Quota side by side: seats, bonds, service rules and documents.",
-      "asOf": "2026-10-07",
+      "asOf": "2026-12-01",
       "official": "https://www.tnmedicalselection.net",
       "dates": [
         {
@@ -1238,6 +1238,11 @@
           "what": "Round 2 virtual vacancy",
           "when": "22 Nov · 731 seats may fall vacant",
           "label": "Published"
+        },
+        {
+          "what": "Round 2 provisional allotment",
+          "when": "24 Nov (PwD 23 Nov) · 2,045 listed: 1,092 fresh, 262 upgraded, 691 retained",
+          "on": "2026-11-24T00:00:00+05:30"
         }
       ]
     },
@@ -4641,6 +4646,38 @@
       "date": "2026-11-23",
       "kind": "Notice",
       "kb": 421
+    },
+    {
+      "region": "Tamil Nadu",
+      "title": "Round 2 provisional allotment: Government quota (allotted from / to, retained)",
+      "file": "tamil-nadu/round2-allotment-government-quota.pdf",
+      "date": "2026-11-24",
+      "kind": "Allotment",
+      "kb": 952
+    },
+    {
+      "region": "Tamil Nadu",
+      "title": "Round 2 provisional allotment: Management quota (CMC, minority, NRI)",
+      "file": "tamil-nadu/round2-allotment-management-quota.pdf",
+      "date": "2026-11-24",
+      "kind": "Allotment",
+      "kb": 572
+    },
+    {
+      "region": "Tamil Nadu",
+      "title": "Round 2 provisional allotment: DNB and 2-year diploma (service)",
+      "file": "tamil-nadu/round2-allotment-dnb-diploma.pdf",
+      "date": "2026-11-24",
+      "kind": "Allotment",
+      "kb": 381
+    },
+    {
+      "region": "Tamil Nadu",
+      "title": "Round 2 provisional allotment: PwD candidates",
+      "file": "tamil-nadu/round2-allotment-pwd.pdf",
+      "date": "2026-11-23",
+      "kind": "Allotment",
+      "kb": 380
     }
   ],
   "updates": [
@@ -5764,6 +5801,13 @@
       "region": "All India",
       "text": "Resignation of a Round 1 or Round 2 seat allowed 23 Nov, 2 pm – 25 Nov, 6 pm, with the security deposit forfeited. Freeze candidates resign at the institute, float candidates online.",
       "doc": "mcc/resignation-round1-2-2026-11-23.pdf"
+    },
+    {
+      "date": "2026-11-24",
+      "region": "Tamil Nadu",
+      "text": "Round 2 provisional allotment: 2,045 candidates on the Government quota, Management quota, DNB / diploma and PwD lists, 1,092 fresh, 262 upgraded and 691 retaining their Round 1 seat. Seats in new government colleges (Tiruppur, Dindigul, Namakkal, Krishnagiri, Ramanathapuram and others) were allotted.",
+      "doc": "tamil-nadu/round2-allotment-government-quota.pdf",
+      "link": "/analysis?r=tamil-nadu&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -5870,8 +5914,8 @@
     },
     "Tamil Nadu": {
       "stage": "Round 2",
-      "note": "Round 2 virtual vacancy out 22 Nov (731 seats).",
-      "asOf": "2026-11-23"
+      "note": "Round 2 provisional allotment out 24 Nov (2,045: 1,092 fresh, 262 upgraded, 691 retained).",
+      "asOf": "2026-12-01"
     },
     "Uttarakhand": {
       "stage": "Round 2",
@@ -6751,6 +6795,16 @@
       "date": "2026-11-30",
       "doc": "mcc/round3-clear-vacancy-2026-11-30.pdf",
       "file": "all-india/seat-matrix-round3.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Tamil Nadu",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 provisional allotment (Government and Management quota, DNB / diploma, PwD)",
+      "date": "2026-11-24",
+      "doc": "tamil-nadu/round2-allotment-government-quota.pdf",
+      "file": "tamil-nadu/allotment-round2.json"
     }
   ],
   "bonds": {

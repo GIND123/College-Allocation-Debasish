@@ -81,13 +81,20 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   <h1>TN PG Medical Counselling 2026–27</h1>
   <p class="lede">A plain-language reading of both state prospectuses for MD / MS / PG Diploma admission: the <span class="tag gq">GQ</span> Government Quota (G.O.(D) No.1142) and the <span class="tag mq">MQ</span> Management &amp; NRI Quota (G.O.(D) No.1143), both dated 07.10.2026.</p>
   <div class="deadline" role="note">
-    <strong>Apply by 15 Oct 2026, 5:00 PM IST</strong>
+    <strong>Round 2 allotted on 24 Nov 2026</strong>
     <span class="left" id="left"></span>
-    <p class="note" style="color:var(--ink)">One window for both quotas, opened 9 Oct at noon. No extensions, and no edits after submitting. Prospectus and notices: <a href="https://www.tnmedicalselection.net" target="_blank" rel="noopener">tnmedicalselection.net</a>.</p>
+    <p class="note" style="color:var(--ink)">Applications closed on 15 Oct. Round 2 is allotted: 2,045 candidates on the Government quota, Management quota, DNB / diploma and PwD lists. Notices: <a href="https://www.tnmedicalselection.net" target="_blank" rel="noopener">tnmedicalselection.net</a>.</p>
     <a class="apply" href="https://regpg.tnmedicalonline.co.in/pgmed26/" target="_blank" rel="noopener">Apply online →</a>
     <span class="note apply-url">regpg.tnmedicalonline.co.in/pgmed26</span>
   </div>
 </header>
+
+<section>
+  <h2>Where Tamil Nadu stands</h2>
+  <p><strong>Round 1</strong> (5 Nov): 1,409 Government quota, 468 Management quota (with CMC, minority and NRI seats) and 11 DNB / 2-year diploma seats were allotted, after the PwD allotment of 30 Oct.</p>
+  <p><strong>Round 2</strong>: registration opened 17 Nov with more seats, including new government colleges. The virtual vacancy list (22 Nov) showed 731 seats that might fall vacant. The provisional allotment of 24 Nov (PwD 23 Nov) lists 2,045 candidates: <strong>1,092 fresh allotments, 262 upgraded and 691 retaining their Round 1 seat</strong>. New seats were allotted in the government colleges at Tiruppur, Dindigul, Karur, Namakkal, Krishnagiri, Ramanathapuram, Nagapattinam, Kallakurichi, Ariyalur, Virudhunagar and the Nilgiris.</p>
+  <p class="note">Joining instructions are in the allotment order; check <a href="https://www.tnmedicalselection.net" target="_blank" rel="noopener">tnmedicalselection.net</a> for the reporting dates.</p>
+</section>
 
 <section>
   <h2>GQ and MQ side by side</h2>
@@ -326,7 +333,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   var el=document.getElementById('left');
   var end=Date.UTC(2026,9,15,11,30); // 15 Oct 2026 17:00 IST
   var ms=end-Date.now();
-  if(ms<=0){el.textContent='Window closed';return;}
+  if(ms<=0){el.textContent='';return;}
   var d=Math.floor(ms/864e5), h=Math.floor(ms%864e5/36e5);
   el.textContent=d+' days '+h+' hrs left';
 })();
