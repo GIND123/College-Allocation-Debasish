@@ -514,7 +514,7 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.deepEqual([by3('Clear vacancy') + by3('Newly added') - 2, by3('Newly added'), by3('Virtual vacancy')], [10382, 11, 21095]);
   // rank journey: AIR 42 took a seat in Odisha's Round 1
   const j = (await b('/api/journey')).json;
-  assert.equal(j.sets.length, 37, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
+  assert.equal(j.sets.length, 38, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
   // 29 Nov: Round 2 allotments, each checked against its Round 1 list
   const moves = async (r, id) => { const o = {}; for (const x of (await b(`/api/regions/${r}/data/${id}`)).json.rows) o[x.move] = (o[x.move] || 0) + 1; return o; };
   assert.deepEqual(await moves('bihar', 'allotment-round-2'), { 'Fresh allotment': 187, Upgraded: 127, 'Kept Round 1 seat': 264 });
@@ -530,6 +530,7 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.deepEqual(await moves('rajasthan', 'allotment-round-2'), { 'Kept Round 1 seat (did not opt for upgrade)': 190, 'Kept Round 1 seat': 446, Upgraded: 331, 'Fresh allotment': 447 });
   assert.deepEqual(await moves('gujarat', 'allotment-round-2'), { 'Kept Round 1 seat': 829, Upgraded: 848, 'Same seat as Round 1': 149, 'Fresh allotment': 664 });
   assert.equal((await moves('gujarat', 'allotment-round-1'))['Seat cancelled after Round 1 (list of 23 Nov)'], 75);
+  assert.deepEqual(await moves('kerala', 'allotment-round-2'), { 'Kept first phase seat': 713, Upgraded: 172, 'Fresh allotment': 208 });
   // 29 Nov: Telangana (KNRUHS), government and management quota, as printed; Phase 2 checked against Phase 1 by roll number
   const tm = (await b('/api/regions/telangana/data/merit-list-2026')).json.lists;
   assert.deepEqual(tm.map(l => l.rows.filter(r => r.ranks.UR).length), [3611, 1612]);

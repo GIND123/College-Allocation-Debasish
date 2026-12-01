@@ -690,7 +690,7 @@
       "label": "Application checklist",
       "authority": "Commissioner for Entrance Examinations (CEE), Kerala",
       "summary": "The five application steps, photo rules, certificates, fees and what to bring at admission.",
-      "asOf": "2026-10-13",
+      "asOf": "2026-12-01",
       "official": "https://cee.kerala.gov.in",
       "dates": [
         {
@@ -702,6 +702,21 @@
           "what": "In-service: printout to Head of Department",
           "when": "By 16 Oct, 5 pm",
           "to": "2026-10-16T17:00:00+05:30"
+        },
+        {
+          "what": "First phase allotment",
+          "when": "2 Nov · 1,082 allotted",
+          "on": "2026-11-02T00:00:00+05:30"
+        },
+        {
+          "what": "In-service and PwD lists; DNB post-MBBS allotment",
+          "when": "Lists 16 Nov · DNB first phase allotment 18 Nov (8 seats)",
+          "on": "2026-11-18T00:00:00+05:30"
+        },
+        {
+          "what": "Second phase allotment",
+          "when": "25 Nov · 1,093 on the list: 208 fresh, 172 moved to a new seat, 713 on their first phase seat",
+          "on": "2026-11-25T00:00:00+05:30"
         }
       ]
     },
@@ -4809,6 +4824,30 @@
       "date": "2026-11-25",
       "kind": "Notice",
       "kb": 363
+    },
+    {
+      "region": "Kerala",
+      "title": "Second phase allotment list (25 Nov)",
+      "file": "kerala/second-phase-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 180
+    },
+    {
+      "region": "Kerala",
+      "title": "Newly added seats at Travancore Medical College, Kollam, by category (available from the first phase)",
+      "file": "kerala/travancore-newly-added-seats.pdf",
+      "date": "2026-11-25",
+      "kind": "Seat matrix",
+      "kb": 4
+    },
+    {
+      "region": "Kerala",
+      "title": "Minority and NRI quota seats at Travancore Medical College, Kollam",
+      "file": "kerala/travancore-minority-nri-seats.pdf",
+      "date": "2026-11-25",
+      "kind": "Seat matrix",
+      "kb": 2
     }
   ],
   "updates": [
@@ -5981,6 +6020,13 @@
       "text": "Round 1 cancelled seats list: 75 candidates gave up their Round 1 seat. They are marked in the Round 1 allotment and the rank trail.",
       "doc": "gujarat/round1-cancelled-seats.pdf",
       "link": "/analysis?r=gujarat&l=allotment-round-1"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Kerala",
+      "text": "Second phase allotment: 1,093 candidates, 208 fresh, 172 moved to a new seat and 713 on their first phase seat; in-service quota seats (HSQ, MESQ, IMSQ) allotted for the first time.",
+      "doc": "kerala/second-phase-allotment.pdf",
+      "link": "/analysis?r=kerala&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -6051,9 +6097,9 @@
       "asOf": "2026-11-28"
     },
     "Kerala": {
-      "stage": "Round 1",
-      "note": "In-service and PwD lists out 16 Nov; DNB post-MBBS first phase allotment 18 Nov.",
-      "asOf": "2026-11-19"
+      "stage": "Round 2",
+      "note": "Second phase allotment out 25 Nov (1,093).",
+      "asOf": "2026-12-01"
     },
     "Madhya Pradesh": {
       "stage": "Round 1",
@@ -7028,6 +7074,16 @@
       "date": "2026-11-25",
       "doc": "gujarat/round2-meritwise-allotment.pdf",
       "file": "gujarat/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Kerala",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Second phase allotment list",
+      "date": "2026-11-25",
+      "doc": "kerala/second-phase-allotment.pdf",
+      "file": "kerala/allotment-round2.json"
     }
   ],
   "bonds": {

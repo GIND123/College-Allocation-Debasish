@@ -67,12 +67,12 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
 </header>
 
 <div class="deadline">
-  <strong>Last date to apply: 16 October 2026, 4:00 PM</strong><br>
-  In-service candidates: printout to Head of Department by <strong>5:00 PM, 16 Oct 2026</strong>
+  <strong>Applications closed on 16 October 2026.</strong> The second phase allotment came out on 25 November.
   <div id="countdown"></div>
 </div>
 
 <nav>
+  <a href="#where-kerala-stands">Where it stands</a>
   <a href="#overview">Overview</a>
   <a href="#eligibility">Eligibility</a>
   <a href="#ready">Get ready</a>
@@ -84,6 +84,13 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
   <a href="#notes">Watch out</a>
   <a href="#links">Official links</a>
 </nav>
+
+<section id="where-kerala-stands">
+  <h2>Where Kerala stands</h2>
+  <p><strong>First phase</strong> (2 Nov): 1,082 candidates allotted. On 16 Nov CEE published the in-service quota lists (HSQ, MESQ, IMSQ) and the PwD list; the DNB post-MBBS first phase allotment (18 Nov) gave 8 in-service seats.</p>
+  <p><strong>Second phase</strong> (25 Nov): 1,093 candidates on the list: 208 fresh allotments, 172 moved to a new seat and 713 on their first phase seat. In-service quota seats were allotted for the first time. New seats at Travancore Medical College, Kollam, were open from the first phase.</p>
+  <p>Watch <a href="https://cee.kerala.gov.in" target="_blank" rel="noopener">cee.kerala.gov.in</a> for the joining dates and the next phase.</p>
+</section>
 
 <section id="overview">
   <h2>Overview</h2>
@@ -284,7 +291,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px}
   var el = document.getElementById("countdown");
   function tick(){
     var d = end - Date.now();
-    if (d <= 0){ el.textContent = "Applications are now closed."; return; }
+    if (d <= 0){ el.textContent = ""; return; }
     var days = Math.floor(d/86400000),
         hrs = Math.floor(d%86400000/3600000),
         mins = Math.floor(d%3600000/60000);
