@@ -1531,8 +1531,21 @@
           "what": "Round 2 result",
           "when": "27 Nov, after 8 pm · join by 30 Nov",
           "on": "2026-11-27T20:00:00+05:30"
+        },
+        {
+          "what": "Round 2 merit list and choice filling",
+          "when": "Merit list 24 Nov (956) · choices 24 Nov, 9 pm – 25 Nov, 11:59 pm",
+          "from": "2026-11-24T13:00:00+05:30",
+          "to": "2026-11-25T23:59:00+05:30"
+        },
+        {
+          "what": "Round 2 result and joining",
+          "when": "Result 27 Nov · revised provisional broadsheet (280 with a seat) · discrepancies by 28 Nov, 4 pm · join by 30 Nov",
+          "from": "2026-11-27T20:00:00+05:30",
+          "to": "2026-11-30T23:59:00+05:30"
         }
-      ]
+      ],
+      "asOf": "2026-12-01"
     },
     {
       "slug": "uttarakhand-seats",
@@ -4939,6 +4952,38 @@
       "date": "2026-11-27",
       "kind": "Notice",
       "kb": 3035
+    },
+    {
+      "region": "Uttarakhand",
+      "title": "Round 2 merit list, MD/MS regular candidates (956, 24 Nov)",
+      "file": "uttarakhand/round2-merit-list.pdf",
+      "date": "2026-11-24",
+      "kind": "Merit list",
+      "kb": 794
+    },
+    {
+      "region": "Uttarakhand",
+      "title": "Round 2 NRI quota list of candidates eligible for choice filling",
+      "file": "uttarakhand/round2-nri-merit-list.pdf",
+      "date": "2026-11-24",
+      "kind": "Merit list",
+      "kb": 40
+    },
+    {
+      "region": "Uttarakhand",
+      "title": "Round 2 seat matrix for state quota seats (roster, vacant and filled), with new NMC-approved seats",
+      "file": "uttarakhand/round2-state-seat-matrix.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 660
+    },
+    {
+      "region": "Uttarakhand",
+      "title": "Round 2 revised provisional complete broadsheet (allotment)",
+      "file": "uttarakhand/round2-revised-provisional-broadsheet.pdf",
+      "date": "2026-11-28",
+      "kind": "Allotment",
+      "kb": 5746
     }
   ],
   "updates": [
@@ -6139,6 +6184,13 @@
       "text": "Round 2 schedule: registration for new candidates 28 Nov – 3 Dec, vacancies 4 Dec, revised merit list 6 Dec, choice filling 7–8 Dec, result 10 Dec, reporting 11–15 Dec.",
       "doc": "madhya-pradesh/round2-schedule-2026-11-27.pdf",
       "link": "/roadmap/madhya-pradesh"
+    },
+    {
+      "date": "2026-11-28",
+      "region": "Uttarakhand",
+      "text": "Round 2 revised provisional allotment: 280 candidates with a seat, 127 fresh, 35 upgraded and 118 retaining their Round 1 seat. Discrepancies to ukneetcounselling@gmail.com by 4 pm on 28 Nov; join by 30 Nov.",
+      "doc": "uttarakhand/round2-revised-provisional-broadsheet.pdf",
+      "link": "/analysis?r=uttarakhand&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -6250,8 +6302,8 @@
     },
     "Uttarakhand": {
       "stage": "Round 2",
-      "note": "Round 2 registration until 23 Nov, 2 pm; merit list 24 Nov, result 27 Nov.",
-      "asOf": "2026-11-23"
+      "note": "Round 2 revised provisional allotment out (280 with a seat); join by 30 Nov.",
+      "asOf": "2026-12-01"
     },
     "Karnataka": {
       "stage": "Round 2",
@@ -7227,6 +7279,26 @@
       "date": "2026-11-28",
       "doc": "himachal-pradesh/round2-final-seat-allocation.pdf",
       "file": "himachal-pradesh/allotment-round2.json"
+    },
+    {
+      "id": "merit-list-round-2",
+      "region": "Uttarakhand",
+      "kind": "merit",
+      "round": "Round 2",
+      "title": "Round 2 merit list (regular) and NRI quota list",
+      "date": "2026-11-24",
+      "doc": "uttarakhand/round2-merit-list.pdf",
+      "file": "uttarakhand/merit-list-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Uttarakhand",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 revised provisional allotment (broadsheet)",
+      "date": "2026-11-28",
+      "doc": "uttarakhand/round2-revised-provisional-broadsheet.pdf",
+      "file": "uttarakhand/allotment-round2.json"
     }
   ],
   "bonds": {

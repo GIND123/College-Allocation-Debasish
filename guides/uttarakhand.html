@@ -94,15 +94,21 @@ a{color:var(--accent)}
 </header>
 
 <nav>
-  <a href="#dates">Dates</a><a href="#eligible">Who can apply</a><a href="#colleges">Colleges</a>
+  <a href="#now">Where it stands</a><a href="#dates">Dates</a><a href="#eligible">Who can apply</a><a href="#colleges">Colleges</a>
   <a href="#costs">Cost calculator</a><a href="#bond">Bond</a><a href="#rules">Rules</a>
   <a href="#reservation">Reservation</a><a href="#docs">Documents</a><a href="#contacts">Contacts</a><a href="#check">Double-check</a>
 </nav>
 
+<section id="now">
+  <h2>Where Uttarakhand stands</h2>
+  <p><strong>Round 1</strong> (3 Nov): provisional allotment from the complete broadsheet; report by 10 Nov.</p>
+  <p><strong>Round 2</strong>: registration until 23 Nov, 2 pm (also the last time to surrender a Round 1 seat and keep the deposit); merit list of 956 candidates and the NRI list on 24 Nov; choices 24–25 Nov; result 27 Nov. The revised provisional broadsheet (28 Nov) shows <strong>280 candidates with a seat: 127 fresh, 35 upgraded and 118 retaining their Round 1 seat</strong>. New NMC-approved seats were added to the Round 2 seat matrix. Join the allotted college by <strong>30 Nov</strong>.</p>
+</section>
+
 <section id="dates">
   <h2>Round 1 dates</h2>
   <ul class="tl" id="timeline"></ul>
-  <p class="muted" style="margin-top:10px">Registration fee: ₹8,000 for every category. Round 2 and 3 dates will be announced later; fresh registration may be allowed in Round 2.</p>
+  <p class="muted" style="margin-top:10px">Registration fee: ₹8,000 for every category. Round 2 dates are under "Where Uttarakhand stands" above.</p>
 </section>
 
 <section id="eligible">
@@ -294,7 +300,7 @@ const cur=events.find(([t,w,s,e])=>now>=new Date(s+"+05:30")&&now<=new Date(e+"+
 const al=document.getElementById('liveAlert');
 if(cur) al.innerHTML=`<b>Happening now:</b> ${cur[0]} (${cur[1]}).`;
 else if(nextEv) al.innerHTML=`<b>Next step:</b> ${nextEv[0]} — ${nextEv[1]}. Registration for Round 1 closed on 26 Oct.`;
-else al.innerHTML=`<b>Round 1 is over.</b> Watch hnbumu.ac.in for Round 2.`;
+else al.innerHTML=`<b>Round 2 is allotted.</b> 280 candidates hold a seat after the revised result of 28 Nov; join by 30 Nov. Watch hnbumu.ac.in for the next round.`;
 if(now<new Date("2026-10-26T17:00+05:30")) al.innerHTML=`<b>Registration closes 26 Oct, 5 PM.</b> Register and pay the ₹8,000 fee before then.`;
 
 // ---------- Cost data (₹ lakh / year tuition) ----------
