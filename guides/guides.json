@@ -4848,6 +4848,38 @@
       "date": "2026-11-25",
       "kind": "Seat matrix",
       "kb": 2
+    },
+    {
+      "region": "Andhra Pradesh",
+      "title": "Competent authority quota, non-service: Phase II final result (26 Nov)",
+      "file": "andhra-pradesh/phase2-cq-nonservice-final.pdf",
+      "date": "2026-11-26",
+      "kind": "Allotment",
+      "kb": 959
+    },
+    {
+      "region": "Andhra Pradesh",
+      "title": "Competent authority quota, in-service: Phase II final result (26 Nov)",
+      "file": "andhra-pradesh/phase2-cq-inservice-final.pdf",
+      "date": "2026-11-26",
+      "kind": "Allotment",
+      "kb": 664
+    },
+    {
+      "region": "Andhra Pradesh",
+      "title": "Management quota: Phase II allotment",
+      "file": "andhra-pradesh/phase2-management-quota.pdf",
+      "date": "2026-11-26",
+      "kind": "Allotment",
+      "kb": 613
+    },
+    {
+      "region": "Andhra Pradesh",
+      "title": "Management quota seat matrix 2026-27, including enhanced and newly sanctioned seats",
+      "file": "andhra-pradesh/management-quota-seat-matrix.pdf",
+      "date": "2026-11-25",
+      "kind": "Seat matrix",
+      "kb": 586
     }
   ],
   "updates": [
@@ -6027,6 +6059,13 @@
       "text": "Second phase allotment: 1,093 candidates, 208 fresh, 172 moved to a new seat and 713 on their first phase seat; in-service quota seats (HSQ, MESQ, IMSQ) allotted for the first time.",
       "doc": "kerala/second-phase-allotment.pdf",
       "link": "/analysis?r=kerala&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-26",
+      "region": "Andhra Pradesh",
+      "text": "Phase II final results (competent authority non-service and in-service, and management quota): 2,429 candidates hold a seat, 1,324 allotted in Phase II and 1,105 on their Phase I seat. Report by 2 pm on 30 Nov.",
+      "doc": "andhra-pradesh/phase2-cq-nonservice-final.pdf",
+      "link": "/analysis?r=andhra-pradesh&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -6047,9 +6086,9 @@
       "asOf": "2026-11-27"
     },
     "Andhra Pradesh": {
-      "stage": "Round 1",
-      "note": "Phase I allotments out (CQ in-service 13 Nov, non-service 15 Nov, management quota 17 Nov); report by 18–20 Nov.",
-      "asOf": "2026-11-17"
+      "stage": "Round 2",
+      "note": "Phase II final results out 26 Nov (2,429 holding a seat); report by 2 pm on 30 Nov.",
+      "asOf": "2026-12-01"
     },
     "Assam": {
       "stage": "Round 1",
@@ -7084,6 +7123,17 @@
       "date": "2026-11-25",
       "doc": "kerala/second-phase-allotment.pdf",
       "file": "kerala/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Andhra Pradesh",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Phase II final results: competent authority (non-service and in-service) and management quota",
+      "short": "Phase II results",
+      "date": "2026-11-26",
+      "doc": "andhra-pradesh/phase2-cq-nonservice-final.pdf",
+      "file": "andhra-pradesh/allotment-round2.json"
     }
   ],
   "bonds": {
