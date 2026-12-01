@@ -783,7 +783,7 @@
       "label": "MD/MS counselling guide",
       "authority": "DME Madhya Pradesh · State quota",
       "summary": "The 27 participating colleges, who can choose which seats, fees and deposits, and the round-by-round rules.",
-      "asOf": "2026-10-14",
+      "asOf": "2026-12-01",
       "official": "https://dme.mponline.gov.in",
       "dates": [
         {
@@ -792,14 +792,33 @@
           "label": "Awaited"
         },
         {
-          "what": "Round 1 reporting withheld (High Court order)",
-          "when": "Next hearing 5 Nov, 2:30 pm",
-          "on": "2026-11-05T14:30:00+05:30"
-        },
-        {
           "what": "Round 1 provisional allotment",
           "when": "29 Oct · 1,110 allotted",
           "on": "2026-10-29T00:00:00+05:30"
+        },
+        {
+          "what": "Round 2 registration (new candidates)",
+          "when": "28 Nov – 3 Dec, 11:59 pm · edits for registered candidates 2–3 Dec",
+          "from": "2026-11-28T00:00:00+05:30",
+          "to": "2026-12-03T23:59:00+05:30"
+        },
+        {
+          "what": "Round 2 vacancies and revised merit list",
+          "when": "Vacancies 4 Dec · objections until 5 Dec, 2 pm · final vacancies 5 Dec · merit list 6 Dec",
+          "from": "2026-12-04T00:00:00+05:30",
+          "to": "2026-12-06T23:59:00+05:30"
+        },
+        {
+          "what": "Round 2 choice filling and locking",
+          "when": "7–8 Dec, 11:59 pm (compulsory, including Round 1 admitted candidates who opted to upgrade)",
+          "from": "2026-12-07T00:00:00+05:30",
+          "to": "2026-12-08T23:59:00+05:30"
+        },
+        {
+          "what": "Round 2 result and reporting",
+          "when": "Result 10 Dec · report 11–15 Dec, 6 pm · mop-up upgrade willingness and resignation 11–15 Dec",
+          "from": "2026-12-10T00:00:00+05:30",
+          "to": "2026-12-15T18:00:00+05:30"
         }
       ]
     },
@@ -4912,6 +4931,14 @@
       "date": "2026-11-28",
       "kind": "Allotment",
       "kb": 287
+    },
+    {
+      "region": "Madhya Pradesh",
+      "title": "Tentative time schedule, second round (DME, 27 Nov)",
+      "file": "madhya-pradesh/round2-schedule-2026-11-27.pdf",
+      "date": "2026-11-27",
+      "kind": "Notice",
+      "kb": 3035
     }
   ],
   "updates": [
@@ -6105,6 +6132,13 @@
       "text": "Round 2 final seat allocation: 164 seats, 98 fresh allotments and 61 moved from their Round 1 seat. In-service candidates complete the bond at DHS. Round 2 merit list: 826 candidates.",
       "doc": "himachal-pradesh/round2-final-seat-allocation.pdf",
       "link": "/analysis?r=himachal-pradesh&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-27",
+      "region": "Madhya Pradesh",
+      "text": "Round 2 schedule: registration for new candidates 28 Nov – 3 Dec, vacancies 4 Dec, revised merit list 6 Dec, choice filling 7–8 Dec, result 10 Dec, reporting 11–15 Dec.",
+      "doc": "madhya-pradesh/round2-schedule-2026-11-27.pdf",
+      "link": "/roadmap/madhya-pradesh"
     }
   ],
   "highlight": {
@@ -6180,9 +6214,9 @@
       "asOf": "2026-12-01"
     },
     "Madhya Pradesh": {
-      "stage": "Round 1",
-      "note": "Round 1 allotment out 29 Oct (1,110 allotted); admission withheld by the High Court's interim order of 2 Nov until its further orders.",
-      "asOf": "2026-11-05"
+      "stage": "Round 2",
+      "note": "Round 2 registration 28 Nov – 3 Dec; choice filling 7–8 Dec; result 10 Dec.",
+      "asOf": "2026-12-01"
     },
     "Maharashtra": {
       "stage": "Round 2",
