@@ -487,7 +487,7 @@
       "label": "Counselling guide",
       "authority": "Atal Medical & Research University (AMRU), Mandi · State quota",
       "summary": "Who can apply, how seats are shared, fees and token money, the service bond, rounds, documents and the errors in the prospectus.",
-      "asOf": "2026-10-22",
+      "asOf": "2026-12-01",
       "official": "https://amruhp.ac.in",
       "dates": [
         {
@@ -537,7 +537,7 @@
         },
         {
           "what": "Round 2 seat allocation and joining",
-          "when": "Provisional 27 Nov · final 28 Nov · join by 30 Nov",
+          "when": "Provisional 27 Nov · final 28 Nov (164 seats: 98 fresh, 61 moved from Round 1) · join by 30 Nov",
           "from": "2026-11-27T00:00:00+05:30",
           "to": "2026-11-30T23:59:00+05:30"
         }
@@ -4880,6 +4880,38 @@
       "date": "2026-11-25",
       "kind": "Seat matrix",
       "kb": 586
+    },
+    {
+      "region": "Himachal Pradesh",
+      "title": "Merit list for MD/MS/DNB 2nd round counselling (826, 23 Nov)",
+      "file": "himachal-pradesh/round2-merit-list.pdf",
+      "date": "2026-11-23",
+      "kind": "Merit list",
+      "kb": 741
+    },
+    {
+      "region": "Himachal Pradesh",
+      "title": "Provisional seat vacancy for the 2nd round, with the increased seats",
+      "file": "himachal-pradesh/round2-provisional-seat-vacancy.pdf",
+      "date": "2026-11-23",
+      "kind": "Seat matrix",
+      "kb": 902
+    },
+    {
+      "region": "Himachal Pradesh",
+      "title": "Revised state quota seat matrix: post-MBBS DNB and increased MD/MS/DNB seats (26 Nov)",
+      "file": "himachal-pradesh/revised-seat-matrix-increased-seats.pdf",
+      "date": "2026-11-26",
+      "kind": "Seat matrix",
+      "kb": 1668
+    },
+    {
+      "region": "Himachal Pradesh",
+      "title": "Final seat allocation, MD/MS/DNB 2nd round (164, 28 Nov)",
+      "file": "himachal-pradesh/round2-final-seat-allocation.pdf",
+      "date": "2026-11-28",
+      "kind": "Allotment",
+      "kb": 287
     }
   ],
   "updates": [
@@ -6066,6 +6098,13 @@
       "text": "Phase II final results (competent authority non-service and in-service, and management quota): 2,429 candidates hold a seat, 1,324 allotted in Phase II and 1,105 on their Phase I seat. Report by 2 pm on 30 Nov.",
       "doc": "andhra-pradesh/phase2-cq-nonservice-final.pdf",
       "link": "/analysis?r=andhra-pradesh&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-28",
+      "region": "Himachal Pradesh",
+      "text": "Round 2 final seat allocation: 164 seats, 98 fresh allotments and 61 moved from their Round 1 seat. In-service candidates complete the bond at DHS. Round 2 merit list: 826 candidates.",
+      "doc": "himachal-pradesh/round2-final-seat-allocation.pdf",
+      "link": "/analysis?r=himachal-pradesh&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -6127,8 +6166,8 @@
     },
     "Himachal Pradesh": {
       "stage": "Round 2",
-      "note": "Round 1 allotted 168 seats (17 Nov). Round 2: apply 19–21 Nov, merit list 21 Nov.",
-      "asOf": "2026-11-19"
+      "note": "Round 2 final seat allocation out 28 Nov (164); join by 30 Nov.",
+      "asOf": "2026-12-01"
     },
     "Jharkhand": {
       "stage": "Round 2",
@@ -7134,6 +7173,26 @@
       "date": "2026-11-26",
       "doc": "andhra-pradesh/phase2-cq-nonservice-final.pdf",
       "file": "andhra-pradesh/allotment-round2.json"
+    },
+    {
+      "id": "merit-list-round-2",
+      "region": "Himachal Pradesh",
+      "kind": "merit",
+      "round": "Round 2",
+      "title": "Merit list for MD/MS/DNB 2nd round counselling",
+      "date": "2026-11-23",
+      "doc": "himachal-pradesh/round2-merit-list.pdf",
+      "file": "himachal-pradesh/merit-list-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Himachal Pradesh",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Final seat allocation, 2nd round",
+      "date": "2026-11-28",
+      "doc": "himachal-pradesh/round2-final-seat-allocation.pdf",
+      "file": "himachal-pradesh/allotment-round2.json"
     }
   ],
   "bonds": {

@@ -175,6 +175,7 @@ footer .wrap { display: grid; gap: 6px; }
 
 <nav class="sections" aria-label="Sections">
   <div class="wrap">
+    <a href="#now">Where it stands</a>
     <a href="#dates">Dates &amp; fee</a>
     <a href="#eligibility">Who can apply</a>
     <a href="#seats">Seat sharing</a>
@@ -190,18 +191,26 @@ footer .wrap { display: grid; gap: 6px; }
 <main>
   <div class="wrap">
 
+    <section id="now" aria-labelledby="h-now">
+      <h2 id="h-now">Where Himachal stands</h2>
+      <div class="callout">
+        <p><strong>Round 1</strong>: 168 seats allotted (final allocation 17 Nov); report by 18 Nov.</p>
+        <p><strong>Round 2</strong>: new merit list of 826 candidates (23 Nov), provisional seat vacancies and the increased seats (23 and 26 Nov), and the <strong>final seat allocation on 28 Nov: 164 seats</strong>, 98 fresh allotments and 61 candidates moved from their Round 1 seat. In-service and job trainee candidates report to their allotted institute and complete the bond at the office of the Director of Health Services.</p>
+      </div>
+    </section>
+
     <section id="dates" aria-labelledby="h-dates">
       <h2 id="h-dates">Dates and application fee</h2>
       <div class="deadline" role="status">
-        <span class="big num" id="countdown">26 Oct</span>
-        <p><strong>Last date to apply and pay: 26 October 2026.</strong> <span id="countdown-text">Applications opened on 22 October.</span></p>
+        <span class="big num" id="countdown">Closed</span>
+        <p><strong>Applications closed on 26 October 2026.</strong> <span id="countdown-text">Round 2 was allotted on 28 November.</span></p>
         <p>Apply only at <a href="https://amruhp.ac.in" target="_blank" rel="noopener">amruhp.ac.in</a> → Admission → Apply for Admission and Counselling → PG MD/MS/DNB.</p>
       </div>
       <div class="grid">
         <div class="fact"><span class="label">General / EWS</span><span class="value num">₹3,600</span><span class="note">Non-refundable</span></div>
         <div class="fact"><span class="label">SC / ST</span><span class="value num">₹2,500</span><span class="note">Non-refundable</span></div>
         <div class="fact"><span class="label">PwD</span><span class="value num">₹0</span><span class="note">No fee</span></div>
-        <div class="fact"><span class="label">Merit list &amp; seat matrix</span><span class="value">Not yet out</span><span class="note">"To be notified" on the AMRU site</span></div>
+        <div class="fact"><span class="label">Merit list &amp; seat matrix</span><span class="value">Published</span><span class="note">Round 1 (12 Nov) and Round 2 (23 Nov)</span></div>
       </div>
       <div class="callout warn">
         <span class="tag">Paying is not applying</span>
@@ -433,7 +442,7 @@ footer .wrap { display: grid; gap: 6px; }
     if (days > 1) { big.textContent = days + ' days'; txt.textContent = 'left to apply.'; }
     else if (days === 1) { big.textContent = '1 day'; txt.textContent = 'left to apply.'; }
     else if (days === 0) { big.textContent = 'Today'; txt.textContent = 'is the last day to apply.'; }
-    else { big.textContent = 'Closed'; txt.textContent = 'Incomplete forms carry forward: log in with your existing details and finally submit before the next round.'; }
+    else { big.textContent = 'Closed'; }
   } catch (e) {}
 
   // Checklist
