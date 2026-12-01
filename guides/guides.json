@@ -4678,6 +4678,14 @@
       "date": "2026-11-23",
       "kind": "Allotment",
       "kb": 380
+    },
+    {
+      "region": "Karnataka",
+      "title": "Round 2 provisional seat allotment, PG medical MD/MS (25 Nov)",
+      "file": "karnataka/round2-provisional-allotment.pdf",
+      "date": "2026-11-25",
+      "kind": "Allotment",
+      "kb": 1469
     }
   ],
   "updates": [
@@ -5808,6 +5816,13 @@
       "text": "Round 2 provisional allotment: 2,045 candidates on the Government quota, Management quota, DNB / diploma and PwD lists, 1,092 fresh, 262 upgraded and 691 retaining their Round 1 seat. Seats in new government colleges (Tiruppur, Dindigul, Namakkal, Krishnagiri, Ramanathapuram and others) were allotted.",
       "doc": "tamil-nadu/round2-allotment-government-quota.pdf",
       "link": "/analysis?r=tamil-nadu&l=allotment-round-2"
+    },
+    {
+      "date": "2026-11-25",
+      "region": "Karnataka",
+      "text": "Round 2 provisional seat allotment (MD/MS): 3,532 candidates, 1,280 fresh allotments and 1,593 moved from their Round 1 seat; 659 hold the same seat as in Round 1. Objections to keauthority-ka@nic.in before 10 am on 26 Nov.",
+      "doc": "karnataka/round2-provisional-allotment.pdf",
+      "link": "/analysis?r=karnataka&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -5924,8 +5939,8 @@
     },
     "Karnataka": {
       "stage": "Round 2",
-      "note": "Round 2 seat matrix out 19 Nov; options until 23 Nov, 11 am.",
-      "asOf": "2026-11-19"
+      "note": "Round 2 provisional allotment out 25 Nov (3,532); objections until 26 Nov, 10 am.",
+      "asOf": "2026-12-01"
     },
     "West Bengal": {
       "stage": "Round 2",
@@ -6805,6 +6820,16 @@
       "date": "2026-11-24",
       "doc": "tamil-nadu/round2-allotment-government-quota.pdf",
       "file": "tamil-nadu/allotment-round2.json"
+    },
+    {
+      "id": "allotment-round-2",
+      "region": "Karnataka",
+      "kind": "allotment",
+      "round": "Round 2",
+      "title": "Round 2 provisional allotment (MD/MS), with course fees",
+      "date": "2026-11-25",
+      "doc": "karnataka/round2-provisional-allotment.pdf",
+      "file": "karnataka/allotment-round2.json"
     }
   ],
   "bonds": {
