@@ -103,6 +103,7 @@ a{color:var(--accent)}
   <h2>Where Uttarakhand stands</h2>
   <p><strong>Round 1</strong> (3 Nov): provisional allotment from the complete broadsheet; report by 10 Nov.</p>
   <p><strong>Round 2</strong>: registration until 23 Nov, 2 pm (also the last time to surrender a Round 1 seat and keep the deposit); merit list of 956 candidates and the NRI list on 24 Nov; choices 24–25 Nov; result 27 Nov. The revised provisional broadsheet (28 Nov) shows <strong>280 candidates with a seat: 127 fresh, 35 upgraded and 118 retaining their Round 1 seat</strong>. New NMC-approved seats were added to the Round 2 seat matrix. Join the allotted college by <strong>30 Nov</strong>.</p>
+  <p><strong>Round 3</strong> (schedule of 4 Dec): register or re-register <strong>4 Dec – 7 Dec, 5 pm</strong>. Float candidates, and those not allotted a seat, must re-register to take part; freeze candidates who completed admission cannot. A Round 1 or 2 seat can be surrendered until the same time, with forfeiture of the security deposit (freeze candidates at the institute, float candidates online). Merit list 8 Dec; choices 8 Dec, 9 pm – 9 Dec, 11:59 pm; result 12 Dec; join by 18 Dec. NRI quota registration closes 6 Dec, 2 pm.</p>
 </section>
 
 <section id="dates">
@@ -300,7 +301,7 @@ const cur=events.find(([t,w,s,e])=>now>=new Date(s+"+05:30")&&now<=new Date(e+"+
 const al=document.getElementById('liveAlert');
 if(cur) al.innerHTML=`<b>Happening now:</b> ${cur[0]} (${cur[1]}).`;
 else if(nextEv) al.innerHTML=`<b>Next step:</b> ${nextEv[0]} — ${nextEv[1]}. Registration for Round 1 closed on 26 Oct.`;
-else al.innerHTML=`<b>Round 2 is allotted.</b> 280 candidates hold a seat after the revised result of 28 Nov; join by 30 Nov. Watch hnbumu.ac.in for the next round.`;
+else al.innerHTML=`<b>Round 3:</b> register by 7 Dec, 5 pm; choices 8–9 Dec; result 12 Dec; join by 18 Dec.`;
 if(now<new Date("2026-10-26T17:00+05:30")) al.innerHTML=`<b>Registration closes 26 Oct, 5 PM.</b> Register and pay the ₹8,000 fee before then.`;
 
 // ---------- Cost data (₹ lakh / year tuition) ----------

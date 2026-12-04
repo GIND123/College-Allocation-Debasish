@@ -247,7 +247,7 @@ test('MCC 2026 Rounds 1 and 2 are built in as national All India datasets, with 
   assert.ok(mcc.every(d => d.state === 'All India'));
   assert.deepEqual(mcc.map(d => d.seats), [29292, 28584], 'every allotment is counted');
   const r1 = mcc.slice(1);
-  assert.deepEqual(visitor.stateData, ['Bihar', 'Chhattisgarh', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Odisha', 'Punjab', 'Rajasthan',
+  assert.deepEqual(visitor.stateData, ['Bihar', 'Chhattisgarh', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Odisha', 'Puducherry', 'Punjab', 'Rajasthan',
     'Tamil Nadu', 'Telangana', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal'], 'state-counselling data is listed separately: 2025 data and the 2026 Round 1 cut-offs');
   const b = browser();
   await b('/api/auth/otp/request', { method: 'POST', body: { ...signUp, state: 'Maharashtra', phone: '9000000120' } });
@@ -274,7 +274,7 @@ test('roadmap pages: guides and stages for everyone, data by account and state',
   assert.deepEqual(od.stages, ['Registration', 'Merit List', 'Round 1', 'Round 2', 'Round 3', 'Stray Vacancy']);
   assert.equal(od.progress.stage, 'Round 2');
   assert.equal(od.access, 'signin');
-  assert.deepEqual(od.data.map(d => d.id).sort(), ['allotment-round-1', 'allotment-round-1-final', 'allotment-round-1-upgraded', 'allotment-round-2', 'merit-list-2026', 'merit-list-round-2', 'seat-matrix-round-1', 'seat-matrix-round-2']);
+  assert.deepEqual(od.data.map(d => d.id).sort(), ['allotment-round-1', 'allotment-round-1-final', 'allotment-round-1-upgraded', 'allotment-round-2', 'allotment-round-2-final', 'merit-list-2026', 'merit-list-round-2', 'seat-matrix-round-1', 'seat-matrix-round-2']);
   const guide = od.guides.find(g => g.slug === 'odisha');
   assert.ok(guide.sections.some(s => s.id === 'key-dates'), 'guide sections are listed');
   const sec = (await v('/api/sections/odisha/key-dates')).json;
@@ -489,7 +489,7 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.equal((await b('/api/journey')).status, 401);
   assert.equal((await b('/api/auth/review', { method: 'POST', body: { username: 'reviewer', password: 'review-pw-1' } })).status, 200);
   const sets = (await b('/api/config')).json.datasets.filter(d => d.kind === 'state' && d.year === 2026);
-  assert.equal(sets.length, 17, 'Bihar joined on 23 Nov, Telangana and Haryana on 29 Nov');
+  assert.equal(sets.length, 18, 'Bihar joined on 23 Nov, Telangana and Haryana on 29 Nov, Puducherry on 4 Dec');
   const tgc = sets.find(d => d.state === 'Telangana');
   assert.equal(tgc.seats, 1811, 'Telangana: government and management quota Phase 1 together');
   const pb = sets.find(d => d.state === 'Punjab');
@@ -514,7 +514,7 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.deepEqual([by3('Clear vacancy') + by3('Newly added') - 2, by3('Newly added'), by3('Virtual vacancy')], [10382, 11, 21095]);
   // rank journey: AIR 42 took a seat in Odisha's Round 1
   const j = (await b('/api/journey')).json;
-  assert.equal(j.sets.length, 41, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
+  assert.equal(j.sets.length, 44, 'with Bihar Round 1 and Chhattisgarh Round 2 (23 Nov), Odisha final Round 1 and Round 2 (28 Nov), Round 2 of Bihar, Jharkhand, West Bengal and Punjab, four Telangana and two Haryana allotments (29 Nov)');
   // 29 Nov: Round 2 allotments, each checked against its Round 1 list
   const moves = async (r, id) => { const o = {}; for (const x of (await b(`/api/regions/${r}/data/${id}`)).json.rows) o[x.move] = (o[x.move] || 0) + 1; return o; };
   assert.deepEqual(await moves('bihar', 'allotment-round-2'), { 'Fresh allotment': 189, Upgraded: 120, 'Kept Round 1 seat': 271 }, 'the revised result of 30 Nov');
@@ -536,6 +536,14 @@ test('2026 Round 1 cut-offs for every state with an allotment; Punjab, Andhra Pr
   assert.equal((await b('/api/regions/himachal-pradesh/data/merit-list-round-2')).json.lists[0].rows.length, 826);
   assert.deepEqual(await moves('uttarakhand', 'allotment-round-2'), { Upgraded: 35, 'Fresh allotment': 127, 'Kept Round 1 seat': 118 });
   assert.deepEqual((await b('/api/regions/uttarakhand/data/merit-list-round-2')).json.lists.map(l => l.rows.length), [956, 10]);
+  // 4 Dec (03.12 folder): Odisha admitted after Round 2, Round 3 / Round 2 seat lists, Puducherry
+  assert.deepEqual(await moves('odisha', 'allotment-round-2-final'), { 'Admitted in Round 2': 220, 'Admitted in Round 1': 98, 'Admitted after the Round 1 upgrade': 17 });
+  assert.equal(sum((await b('/api/regions/haryana/data/seat-matrix-round-3')).json.rows), 307);
+  assert.equal(sum((await b('/api/regions/madhya-pradesh/data/seat-matrix-round-2')).json.rows), 1931);
+  assert.equal(sum((await b('/api/regions/rajasthan/data/seat-matrix-round-3')).json.rows), 1591);
+  assert.equal((await b('/api/regions/puducherry/data/merit-list-2026')).json.lists[0].rows.length, 1250);
+  assert.equal((await b('/api/regions/puducherry/data/allotment-round-1')).json.rows.length, 278);
+  assert.equal((await b('/api/regions/puducherry/data/allotment-round-1-admitted')).json.rows.length, 111);
   // 29 Nov: Telangana (KNRUHS), government and management quota, as printed; Phase 2 checked against Phase 1 by roll number
   const tm = (await b('/api/regions/telangana/data/merit-list-2026')).json.lists;
   assert.deepEqual(tm.map(l => l.rows.filter(r => r.ranks.UR).length), [3611, 1612]);
