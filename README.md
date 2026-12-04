@@ -294,6 +294,14 @@ From the client's 29 Nov folder, Round 2 allotments checked against each state's
 - **Karnataka in-service lists:** Kannada scans, kept as documents.
 - **Guides:** Tamil Nadu, Maharashtra, Kerala, Himachal, MP and Uttarakhand each got a "Where … stands" section in place of the closed application deadline.
 
+**4 Dec: the client's 03.12 folder.**
+
+- **Bihar:** BCECEB withdrew its Round 2 result of 28 Nov for a technical error and republished it on 30 Nov (580). The site now uses the revised result (`REV_PGMAC26_ALT_R2.pdf`, from bceceboard.bihar.gov.in), whose allotted-category column moved after the branch. The old PDF stays listed, marked as withdrawn.
+- **Odisha:** admitted list after Rounds 1 and 2 (335). All 220 Round 2 admissions match the Round 2 allotment.
+- **Round 3 and Round 2 seat lists:** Haryana's Round 3 vacancies (307; the reader repairs course cells cut in print), Rajasthan's Round 3 matrix (1,591, matching the printed totals) and MP's Round 2 vacancies (1,931; every row adds up to its printed remaining seats).
+- **Puducherry (new):** the applicants list (1,250), the Round 1 allotment (278) and the admitted lists (111). These are read from the page text, because the table reader drops every other row.
+- **Schedules and notices:** Round 3 or mop-up schedules for Andhra, Himachal, Jharkhand, Rajasthan and Uttarakhand, Telangana's free-exit extension and Karnataka's cancellation penalties, in the dates, guides and news.
+
 Allotment analysis keeps separately numbered merit lists apart: a Direct / In-service tab (Odisha numbers its in-service list from 1) and, for UP, an MD/MS / DNB merit list tab. `streamOf()` in `public/js/app.js` decides which a row belongs to.
 
 A state with documents but no guide yet (Punjab) still gets a card. The server refuses to start if a document's file is missing or an update points to a document that isn't listed.
