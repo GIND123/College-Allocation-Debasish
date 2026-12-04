@@ -232,7 +232,7 @@
       "label": "PGMAC counselling guide",
       "authority": "BCECEB · State quota",
       "summary": "Rounds 1 and 2 schedule, fees and deposits, freeze vs float, a seat finder by branch and category, and documents.",
-      "asOf": "2026-11-28",
+      "asOf": "2026-12-04",
       "official": "https://bceceboard.bihar.gov.in",
       "dates": [
         {
@@ -271,14 +271,14 @@
         },
         {
           "what": "Round 2 result",
-          "when": "28 Nov · 578: 187 fresh, 127 upgraded, 264 keep their Round 1 seat · allotment orders until 1 Dec",
-          "on": "2026-11-28T00:00:00+05:30"
+          "when": "28 Nov result withdrawn (technical error) · revised result 30 Nov: 580, 189 fresh, 120 upgraded, 271 keep their Round 1 seat",
+          "on": "2026-11-30T00:00:00+05:30"
         },
         {
           "what": "Round 2 document verification and admission",
-          "when": "30 Nov – 1 Dec",
-          "from": "2026-11-30T00:00:00+05:30",
-          "to": "2026-12-01T23:59:00+05:30"
+          "when": "Revised: 2–4 Dec · allotment order download 30 Nov – 4 Dec",
+          "from": "2026-12-02T00:00:00+05:30",
+          "to": "2026-12-04T23:59:00+05:30"
         },
         {
           "what": "Fee structure (every college)",
@@ -4371,7 +4371,7 @@
     },
     {
       "region": "Bihar",
-      "title": "Round 2 seat allotment result",
+      "title": "Round 2 seat allotment result of 28 Nov (withdrawn on 30 Nov for a technical error)",
       "file": "bihar/round2-allotment-result.pdf",
       "date": "2026-11-28",
       "kind": "Allotment",
@@ -5016,6 +5016,30 @@
       "date": "2026-10-31",
       "kind": "Notice",
       "kb": 391
+    },
+    {
+      "region": "Bihar",
+      "title": "Revised Round 2 seat allotment result (30 Nov; replaces the result of 28 Nov)",
+      "file": "bihar/round2-allotment-result-revised.pdf",
+      "date": "2026-11-30",
+      "kind": "Allotment",
+      "kb": 293
+    },
+    {
+      "region": "Bihar",
+      "title": "Revised opening and closing ranks, Round 2 (30 Nov)",
+      "file": "bihar/round2-opening-closing-ranks-revised.pdf",
+      "date": "2026-11-30",
+      "kind": "Allotment",
+      "kb": 106
+    },
+    {
+      "region": "Bihar",
+      "title": "Advt. 06: Round 2 result withdrawn and republished; revised verification and admission dates (30 Nov)",
+      "file": "bihar/adv-06-round2-revised-schedule.pdf",
+      "date": "2026-11-30",
+      "kind": "Notice",
+      "kb": 139
     }
   ],
   "updates": [
@@ -6066,8 +6090,7 @@
     {
       "date": "2026-11-28",
       "region": "Bihar",
-      "text": "Round 2 result: 578 candidates hold a seat, 187 fresh allotments and 127 upgrades; 264 keep their Round 1 seat. Allotment orders until 1 Dec, admission 30 Nov – 1 Dec.",
-      "link": "/analysis?r=bihar&l=allotment-round-2"
+      "text": "Round 2 result published (578 holding a seat). It was withdrawn on 30 Nov for a technical error; see the revised result."
     },
     {
       "date": "2026-11-27",
@@ -6229,6 +6252,13 @@
       "region": "Karnataka",
       "text": "In-service lists published by KEA: doctors eligible for MD/MS deputation (Medical Education, 2 and 26 Nov) and Health & Family Welfare doctors eligible for PG degree, DNB and diploma (39, 7 Nov). In-service doctors may choose only the specialties named for them; in-service DNB diploma seats are for the department's own doctors.",
       "doc": "karnataka/inservice-eligible-md-ms-2026-11-26.pdf"
+    },
+    {
+      "date": "2026-11-30",
+      "region": "Bihar",
+      "text": "Revised Round 2 result: 580 candidates hold a seat, 189 fresh allotments and 120 upgrades; 271 keep their Round 1 seat. It replaces the result of 28 Nov. Allotment orders until 4 Dec; document verification and admission 2–4 Dec.",
+      "doc": "bihar/round2-allotment-result-revised.pdf",
+      "link": "/analysis?r=bihar&l=allotment-round-2"
     }
   ],
   "highlight": {
@@ -6260,8 +6290,8 @@
     },
     "Bihar": {
       "stage": "Round 2",
-      "note": "Round 2 result out 28 Nov (578); admission 30 Nov – 1 Dec.",
-      "asOf": "2026-11-28"
+      "note": "Revised Round 2 result out 30 Nov (580), replacing the withdrawn result of 28 Nov; admission 2–4 Dec.",
+      "asOf": "2026-12-04"
     },
     "Chandigarh": {
       "stage": "Round 2",
@@ -7049,9 +7079,9 @@
       "region": "Bihar",
       "kind": "allotment",
       "round": "Round 2",
-      "title": "Round 2 seat allotment result",
-      "date": "2026-11-28",
-      "doc": "bihar/round2-allotment-result.pdf",
+      "title": "Round 2 seat allotment result (revised)",
+      "date": "2026-11-30",
+      "doc": "bihar/round2-allotment-result-revised.pdf",
       "file": "bihar/allotment-round2.json"
     },
     {
